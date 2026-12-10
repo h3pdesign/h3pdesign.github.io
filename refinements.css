@@ -51,22 +51,33 @@
 .app-orbit-complete .app-orbit-caption a { display: inline-block; text-underline-offset: 3px; }
 .hero-panorama-updated { aspect-ratio: 1.8 / 1; margin-bottom: 44px; }
 .hero-panorama-updated .panorama-layer > picture { display: block; }
-.hero-panorama-updated .panorama-neon { top: 10%; left: 16%; width: 68%; transform: none; }
 .hero-panorama-updated:hover .panorama-neon { transform: none; }
-.hero-panorama-updated .panorama-metrics { top: 14%; left: 83%; width: 16%; }
-.hero-panorama-updated .panorama-lingua { top: 32%; left: 1%; width: 15%; }
-.hero-panorama-updated .panorama-liquid { z-index: 4; top: 41%; left: 71%; width: 15%; }
+.hero-panorama-updated .panorama-neon { z-index: 1; top: 12%; left: 20%; width: 58%; transform: none; }
+.hero-panorama-updated .panorama-lingua { z-index: 3; top: 30%; left: 0; width: 14%; }
+.hero-panorama-updated .panorama-morphia { z-index: 2; top: 6%; left: 11%; width: 14%; }
+.hero-panorama-updated .panorama-liquid { z-index: 4; top: 42%; left: 64%; width: 14%; }
+.hero-panorama-updated .panorama-broadside { z-index: 3; top: 22%; left: 74%; width: 14%; }
+.hero-panorama-updated .panorama-broadside-watch { z-index: 5; top: 64%; left: 84%; width: 7%; }
+.hero-panorama-updated .panorama-metrics { z-index: 2; top: 3%; left: 85%; width: 15%; }
+.hero-panorama-updated .panorama-morphia,
+.hero-panorama-updated .panorama-broadside,
+.hero-panorama-updated .panorama-broadside-watch { transform: none; }
 .panorama-caption { position: absolute; z-index: 5; display: block; top: 100%; left: 50%; width: max-content; max-width: 100%; margin-top: 7px; padding: 3px 0; color: var(--ink); font: 11px/1.4 'DM Mono', monospace; letter-spacing: .035em; text-align: center; text-decoration: none; text-underline-offset: 4px; transform: translateX(-50%); }
 .panorama-caption:hover, .panorama-caption:focus-visible { text-decoration: underline; }
 .caption-metrics { top: auto; bottom: 100%; margin-top: 0; margin-bottom: 7px; }
+.caption-morphia, .caption-broadside { top: auto; bottom: 100%; margin-top: 0; margin-bottom: 7px; }
 .project[id^='project-'] { scroll-margin-top: 110px; }
 @media (max-width: 760px) {
-  .hero-panorama-updated { aspect-ratio: .9 / 1; margin-bottom: 52px; }
+  .hero-panorama-updated { aspect-ratio: .85 / 1; margin-bottom: 64px; }
   .hero-panorama-updated .panorama-neon { top: 0; left: 0; width: 100%; }
-  .hero-panorama-updated .panorama-lingua { top: 45%; left: 3%; width: 28%; }
-  .hero-panorama-updated .panorama-liquid { top: 45%; left: 36%; width: 28%; }
-  .hero-panorama-updated .panorama-metrics { top: 45%; left: 69%; width: 28%; }
-  .panorama-caption { font-size: 10px; }
+  .hero-panorama-updated .panorama-lingua { top: 48%; left: 1%; width: 18%; }
+  .hero-panorama-updated .panorama-morphia { top: 58%; left: 20.5%; width: 18%; }
+  .hero-panorama-updated .panorama-liquid { top: 48%; left: 40%; width: 18%; }
+  .hero-panorama-updated .panorama-broadside { top: 58%; left: 59.5%; width: 18%; }
+  .hero-panorama-updated .panorama-metrics { top: 48%; left: 81%; width: 18%; }
+  .hero-panorama-updated .panorama-broadside-watch { display: none; }
+  .caption-morphia, .caption-broadside { top: 100%; bottom: auto; margin: 7px 0 0; }
+  .panorama-caption { font-size: 9px; line-height: 1.25; }
   .caption-neon { top: auto; bottom: 100%; margin: 0 0 7px; }
   .caption-metrics { top: 100%; bottom: auto; margin: 7px 0 0; }
 }
