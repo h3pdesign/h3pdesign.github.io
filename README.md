@@ -12,7 +12,7 @@ This site is the broader practice around a collection of independent Apple apps,
 
 ## What is represented
 
-- Native Apple software, including Neon Vision Editor, GitBird, Lingua Latina, and Metrics Data
+- Native Apple software, including Neon Vision Editor, GitBird, Broadside, Lingua Latina, and Metrics Data
 - Writing, photography, and place-based notes through Voyages and other publishing channels
 - Public repositories, data-quality tooling, and developer infrastructure
 - Documentation, support, release links, and selected project context
