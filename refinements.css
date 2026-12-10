@@ -88,3 +88,7 @@
   .signal { padding: 20px; gap: 12px; }
   .hero-actions { display: flex; flex-wrap: wrap; }
 }
+.project-image.broadside { background: var(--panel); }
+.project-image.broadside > picture img { object-fit: contain; object-position: center; }
+.project.app-card[data-project='broadside'] { --app-tint: var(--panel); }
+.daily-feature-card[data-project='broadside'] { --daily-tint: var(--panel); }
