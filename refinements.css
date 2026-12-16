@@ -103,3 +103,8 @@
 .project-image.broadside > picture img { object-fit: contain; object-position: center; }
 .project.app-card[data-project='broadside'] { --app-tint: var(--panel); }
 .daily-feature-card[data-project='broadside'] { --daily-tint: var(--panel); }
+.project-image.votum { background: var(--panel); }
+.project-image.votum > picture img { object-fit: contain; object-position: center; }
+.project.app-card[data-project='votum'] { --app-tint: var(--panel); }
+.daily-feature-card[data-project='votum'] { --daily-tint: var(--panel); }
+.repo-votum { --repo-wash: #c9cdf2; }
