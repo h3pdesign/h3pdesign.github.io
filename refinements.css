@@ -108,3 +108,8 @@
 .project.app-card[data-project='votum'] { --app-tint: var(--panel); }
 .daily-feature-card[data-project='votum'] { --daily-tint: var(--panel); }
 .repo-votum { --repo-wash: #c9cdf2; }
+.project-image.vistral { background: var(--panel); }
+.project-image.vistral > picture img { object-fit: contain; object-position: center; }
+.project.app-card[data-project='vistral'] { --app-tint: var(--panel); }
+.daily-feature-card[data-project='vistral'] { --daily-tint: var(--panel); }
+.repo-vistral { --repo-wash: #bfe9e2; }
