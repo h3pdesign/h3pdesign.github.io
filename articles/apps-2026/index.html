@@ -18,9 +18,10 @@ h2.subtitle{font-weight:400;font-size:22px;color:#6b6b6b;margin:0 0 32px}
 figure{margin:36px 0;text-align:center} img{max-width:100%;height:auto}
 figure img[src*="iphone"],figure img[src*="watch"]{max-height:640px;width:auto}
 figure img[src*="ipad"]{max-height:760px;width:auto}
-figure img[src*="icon-"]{width:96px;height:96px}
 figcaption{font:15px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:#6b6b6b;margin-top:10px}
 a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
+figure img[src*="icon-"]{width:96px;height:96px}
+html{scroll-behavior:smooth}
 </style>
 </head>
 <body>
@@ -30,7 +31,25 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/cover.png" alt="Twelve h3p app icons"></figure>
 <p>This year I sent twelve apps to Apple platforms. Some are developer tools I needed myself. Others started as small experiments that got out of hand. They share no code base and no business model, but they share a few convictions, and those convictions are the reason this article exists.</p>
 <p>I wanted to write down, in one place, what each app does, what changed in its latest release, and how it feels to build it. Partly so you can find something useful. Partly so I can look back in a year and see whether I kept my promises.</p>
-<h2>The overview</h2>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#the-overview">The overview</a></li>
+<li><a href="#neon-vision-editor">Neon Vision Editor</a></li>
+<li><a href="#gitbird">GitBird</a></li>
+<li><a href="#liquid-record">Liquid Record</a></li>
+<li><a href="#metrics-data">Metrics Data</a></li>
+<li><a href="#lingua-latina">Lingua Latina</a></li>
+<li><a href="#morphia">Morphia</a></li>
+<li><a href="#image-sorter">Image Sorter</a></li>
+<li><a href="#vistral">Vistral</a></li>
+<li><a href="#broadside">Broadside</a></li>
+<li><a href="#history-vision">History Vision</a></li>
+<li><a href="#votum">Votum</a></li>
+<li><a href="#release-assistant">Release Assistant</a></li>
+<li><a href="#coming-next-prismwake">Coming next: Prismwake</a></li>
+<li><a href="#what-ties-it-together">What ties it together</a></li>
+</ul>
+<h2 id="the-overview">The overview</h2>
 <p>I'm an independent developer in Copenhagen. Everything I make is native Swift: SwiftUI where it fits, AppKit and UIKit where it doesn't. The motto on my GitHub profile is "Native by default. Human by design.", and I try to take both halves seriously.</p>
 <p><strong>Native by default</strong> means the app should feel like it belongs on the device. It should respect system fonts, Dynamic Type, dark mode, VoiceOver, keyboard shortcuts and the way a Mac differs from an iPad. It should be fast on cold launch and not ship a web view pretending to be an app.</p>
 <p><strong>Human by design</strong> means the app should be calm. No dark patterns, no account walls when an account isn't needed, no tracking. Most of these apps list <em>Data Not Collected</em> on the App Store, and that's a design decision, not a marketing line. When an app uses AI, the AI is optional, labelled, and as often as possible on device.</p>
@@ -51,7 +70,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 </ul>
 <p>All the App Store apps are listed under <a href="https://apps.apple.com/us/developer/hilthart-pedersen/id1875942631">Hilthart Pedersen on the App Store</a>, and the documentation for each lives at <a href="https://apps-h3p.com">apps-h3p.com</a>.</p>
 <p>Now, one by one.</p>
-<h2>Neon Vision Editor</h2>
+<h2 id="neon-vision-editor">Neon Vision Editor</h2>
 <figure><img src="images/icon-neon.png" alt="Neon Vision Editor app icon"></figure>
 <p><em>Platforms: macOS, iPadOS, iOS, visionOS · Latest: 2.5.3 on GitHub, December 18, 2026</em></p>
 <p><a href="https://h3pdesign.github.io/Neon-Vision-Editor/">Website</a> · <a href="https://apps.apple.com/us/app/neon-vision-editor/id6758950965">App Store</a> · <a href="https://github.com/h3pdesign/Neon-Vision-Editor/releases">GitHub Releases</a></p>
@@ -62,7 +81,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/neon-ipad.png" alt="Neon Vision Editor on iPad with project cards"><figcaption>On iPad, project cards give you an overview of a whole folder of notes.</figcaption></figure>
 <figure><img src="images/neon-iphone.png" alt="Neon Vision Editor on iPhone editing code"><figcaption>The same editor on iPhone, with the formatting toolbar under your thumb.</figcaption></figure>
 <p><strong>How it feels:</strong> that last fix is the kind of work I love and nobody notices. A slow launch in a big project is the sort of thing that makes you quietly stop using an editor. Making it disappear is more satisfying to me than any new feature.</p>
-<h2>GitBird</h2>
+<h2 id="gitbird">GitBird</h2>
 <figure><img src="images/icon-gitbird.png" alt="GitBird app icon"></figure>
 <p><em>Platform: macOS · Latest: 2.1.10, October 25, 2026 · Free on GitHub</em></p>
 <p><a href="https://github.com/h3pdesign/GitBird">GitHub repository</a> · <a href="https://github.com/h3pdesign/GitBird/releases">Download from GitHub Releases</a> · <a href="https://apps-h3p.com/apps/gitbird/overview">Documentation</a></p>
@@ -70,7 +89,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/gitbird-mac.png" alt="GitBird notification popover on a MacBook Pro desktop"><figcaption>GitBird's popover: everything that needs you, nothing that doesn't.</figcaption></figure>
 <p>The October releases made bulk actions safer, with a confirmation inside the popup and progress for each item. There are now local filters for mentions, review requests and repositories, better recovery after a failed refresh, and clearer GitLab actions. Tokens live in the macOS Keychain and are only sent to the GitHub or GitLab hosts you configured, including self-managed GitLab. The app is signed, notarized and distributed through GitHub Releases.</p>
 <p><strong>How it feels:</strong> GitBird is a small app with a big effect on my day. I check it instead of my inbox, and that alone has made mornings quieter.</p>
-<h2>Liquid Record</h2>
+<h2 id="liquid-record">Liquid Record</h2>
 <figure><img src="images/icon-liquid-record.png" alt="Liquid Record app icon"></figure>
 <p><em>Platforms: iPhone, iPad · Latest: 1.6, December 2026</em></p>
 <p><a href="https://h3pdesign.github.io/Liquid-Record-Public/">Website</a> · <a href="https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944">App Store</a></p>
@@ -80,7 +99,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/liquid-record-ipad.png" alt="Liquid Record on iPad in landscape"><figcaption>On iPad the console gets room to breathe, with the full waveform beside the transport.</figcaption></figure>
 <p>One recording with playback is free. A one-time Full Access purchase unlocks everything else. There is no subscription, and there won't be.</p>
 <p><strong>How it feels:</strong> I wanted an app that feels like hardware. Turning the transport dial with your thumb should feel as definite as a physical control. When it does, the app disappears and you just record.</p>
-<h2>Metrics Data</h2>
+<h2 id="metrics-data">Metrics Data</h2>
 <figure><img src="images/icon-metrics-data.png" alt="Metrics Data app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Mac, Apple Watch · Latest: 1.1.5, November 25, 2026</em></p>
 <p><a href="https://h3pdesign.github.io/Metrics-Data-Public/">Website</a> · <a href="https://apps.apple.com/us/app/metrics-data/id6758959570">App Store</a></p>
@@ -91,7 +110,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/metrics-mac.png" alt="Metrics Data on a MacBook Pro"><figcaption>The new native Mac app.</figcaption></figure>
 <figure><img src="images/metrics-watch.png" alt="Metrics Data on Apple Watch"><figcaption>Today's earnings on the wrist.</figcaption></figure>
 <p><strong>How it feels:</strong> this one started as a tool for myself, because I was tired of a heavy web dashboard to answer one question: how did today go? The Watch app answers it in half a second, and that still makes me smile.</p>
-<h2>Lingua Latina</h2>
+<h2 id="lingua-latina">Lingua Latina</h2>
 <figure><img src="images/icon-lingua-latina.png" alt="Lingua Latina app icon"></figure>
 <p><em>Platforms: iPhone, iPad · Latest: 1.8.6, December 7, 2026</em></p>
 <p><a href="https://h3pdesign.github.io/Lingua-Latina-Public/">Website</a> · <a href="https://apps.apple.com/us/app/lingua-latina/id6767503541">App Store</a></p>
@@ -99,7 +118,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/lingua-latina-iphone.png" alt="Lingua Latina Ask screen on iPhone"><figcaption>Ask directly: look up "puella" and get meaning, principal parts and morphology.</figcaption></figure>
 <p>The latest release keeps context across AI follow-up questions and explains provider readiness better in Offline Only mode. Before that, 1.8.3 brought two-column Grammar and Study views on the large inner display of foldable iPhones, remembered your tab when you fold or unfold, kept Dictionary results when you switch tabs, and improved battery life by loading grammar, citations and sources only once per launch. Translation checks also got stricter about omitted sentences, questions and negation, and AI translations are clearly marked.</p>
 <p><strong>How it feels:</strong> Latin rewards patience, and I wanted the app to have the same temperament. No streaks, no confetti, no pressure. Just a clear answer and a reason to come back tomorrow.</p>
-<h2>Morphia</h2>
+<h2 id="morphia">Morphia</h2>
 <figure><img src="images/icon-morphia.png" alt="Morphia app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Apple Watch · Latest: 1.4.0, November 25, 2026</em></p>
 <p><a href="https://h3pdesign.github.io/Morphia-Public/">Website</a> · <a href="https://apps.apple.com/us/app/morphia-living-art/id6833573410">App Store</a></p>
@@ -109,7 +128,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/morphia-iphone-slime.png" alt="Morphia Slime Mould mode on iPhone, a glowing Physarum network"><figcaption>Slime Mould: a Physarum network searching for the shortest path between food sources.</figcaption></figure>
 <p>Morphia follows Reduce Motion and has its own Reduce flashing setting. It's free to start, with a one-time Studio unlock.</p>
 <p><strong>How it feels:</strong> I could watch the Coats mode for hours. There's something humbling about a pair of simple equations producing a leopard. Building Morphia reminded me that software can be beautiful without being useful, and that sometimes being beautiful is the use.</p>
-<h2>Image Sorter</h2>
+<h2 id="image-sorter">Image Sorter</h2>
 <figure><img src="images/icon-image-sorter.png" alt="Image Sorter app icon"></figure>
 <p><em>Platform: macOS · Latest: 1.1, December 5, 2026</em></p>
 <p><a href="https://h3pdesign.github.io/Image-Sorter-AI-Public/">Website</a> · <a href="https://apps.apple.com/us/app/image-sorter-ai/id6832581913">Mac App Store</a></p>
@@ -117,7 +136,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/image-sorter-mac.png" alt="Image Sorter review queue on a MacBook Pro"><figcaption>The review queue: every suggestion with its category, new name and confidence before anything moves.</figcaption></figure>
 <p>Version 1.1 lets you import entire folders, recategorize several images at once, and preview a selection with Quick Look. From version 1.4 on, the app is free to download with a 7-day trial, and unlimited sorting is a one-time Image Sorter Pro purchase.</p>
 <p><strong>How it feels:</strong> I don't trust software that moves my files without asking. Image Sorter is built on that distrust: nothing happens until you've seen it, and there's always undo.</p>
-<h2>Vistral</h2>
+<h2 id="vistral">Vistral</h2>
 <figure><img src="images/icon-vistral.png" alt="Vistral app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Apple Watch · Latest: 1.4.0, December 14, 2026</em></p>
 <p><a href="https://h3pdesign.github.io/Vistral-Public/">Website</a> · <a href="https://apps.apple.com/us/app/vistral/id6759879882">App Store</a></p>
@@ -127,7 +146,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/vistral-ipad.png" alt="Vistral dashboard on iPad"><figcaption>On iPad, the dashboard spreads out with a weekly story at the top.</figcaption></figure>
 <figure><img src="images/vistral-watch.png" alt="Vistral signals on Apple Watch"><figcaption>Signals on Apple Watch.</figcaption></figure>
 <p><strong>How it feels:</strong> "explainable" is the word I care about most here. If a chart tells you something about your life, you deserve to know how it got there.</p>
-<h2>Broadside</h2>
+<h2 id="broadside">Broadside</h2>
 <figure><img src="images/icon-broadside.png" alt="Broadside app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Mac · Latest: 1.5.0 on iPhone, December 16, 2026</em></p>
 <p><a href="https://h3pdesign.github.io/Broadside-Public/">Website</a> · <a href="https://apps.apple.com/us/app/broadside-newspaper/id6839681018">App Store</a></p>
@@ -139,7 +158,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/broadside-watch.png" alt="Broadside on Apple Watch"><figcaption>A story on the wrist, ready to continue on iPhone.</figcaption></figure>
 <p>Coming next in 1.6: CarPlay reads your headlines aloud, a Share to Broadside extension, sections by topic, merged duplicate stories, a printable PDF edition, and an E-Ink theme.</p>
 <p><strong>How it feels:</strong> I built Broadside because I missed the feeling of finishing the news. An infinite feed never ends. A newspaper does, and that ending is a gift.</p>
-<h2>History Vision</h2>
+<h2 id="history-vision">History Vision</h2>
 <figure><img src="images/icon-history-vision.png" alt="History Vision app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Mac, Apple Watch · Latest: 1.1 (Mac 1.1.1), December 2026</em></p>
 <p><a href="https://h3pdesign.github.io/History-Vision-Public/">Website</a> · <a href="https://apps.apple.com/us/app/history-vision/id6811299487">App Store</a></p>
@@ -150,7 +169,7 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/history-vision-mac.png" alt="History Vision timeline on a MacBook Pro"><figcaption>The timeline on the Mac.</figcaption></figure>
 <figure><img src="images/history-vision-watch.png" alt="History Vision on Apple Watch"><figcaption>A daily read on Apple Watch, fully offline.</figcaption></figure>
 <p><strong>How it feels:</strong> history is full of confident sentences that turn out to be wrong. I wanted an app that is comfortable saying "the sources disagree", and History Vision is my attempt.</p>
-<h2>Votum</h2>
+<h2 id="votum">Votum</h2>
 <figure><img src="images/icon-votum.png" alt="Votum app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Apple Watch, Web · Latest: 1.0.0, December 16, 2026</em></p>
 <p><a href="https://h3pdesign.github.io/votum-data/">Website</a> · <a href="https://h3pdesign.github.io/votum-data/app/">Web app</a> · <a href="https://apps.apple.com/us/app/votum-politik-umfragen/id6847513547">App Store</a></p>
@@ -161,19 +180,19 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/votum-watch.png" alt="Votum Bundestag trend on Apple Watch"><figcaption>The Bundestag trend on Apple Watch.</figcaption></figure>
 <figure><img src="images/votum-web.png" alt="Votum web version on a MacBook Pro"><figcaption>The web version shows the same data and calculations in any browser.</figcaption></figure>
 <p><strong>How it feels:</strong> polls are noisy, and headlines love the noise. Votum is my small contribution to reading them with a bit more patience, and it was the most demanding data project I've shipped.</p>
-<h2>Release Assistant</h2>
+<h2 id="release-assistant">Release Assistant</h2>
 <figure><img src="images/icon-release-assistant.png" alt="Release Assistant app icon"></figure>
 <p><em>Platform: macOS · Status: internal alpha</em></p>
 <p><a href="https://apps-h3p.com/apps/release-assistant/overview">Documentation</a> · not on the App Store</p>
 <p>Release Assistant is the tool that ships the other tools. It wraps my release pipeline for Xcode projects in guardrails: it checks the repository and workflow readiness, rejects invalid tags and dates, verifies GitHub authentication, runs a dry run before the real thing, and handles notarized builds on hosted or self-hosted runners. Every run writes an audit log.</p>
 <figure><img src="images/release-assistant-mac.png" alt="Release Assistant on a MacBook Pro"><figcaption>Release Assistant: every check visible before anything is published.</figcaption></figure>
 <p>It's not public yet, and it may never be a product. But it's the reason I can release a dozen apps without dreading release day.</p>
-<h2>Coming next: Prismwake</h2>
+<h2 id="coming-next-prismwake">Coming next: Prismwake</h2>
 <figure><img src="images/icon-prismwake.png" alt="Prismwake app icon"></figure>
 <p><a href="https://h3pdesign.github.io/Prismwake-Public/">Website</a> · in development</p>
 <p>One more app is in development. Prismwake compares downloads, sales, proceeds and subscriber activity across an App Store portfolio, all analysed on device with direct requests to Apple. As you can imagine, it scratches an itch I have with twelve apps.</p>
 <figure><img src="images/prismwake-iphone.png" alt="Prismwake trends on iPhone"><figcaption>An early look at Prismwake's trends view, with demo data.</figcaption></figure>
-<h2>What ties it together</h2>
+<h2 id="what-ties-it-together">What ties it together</h2>
 <p>Looking at the list, I notice the same few ideas over and over. Keep data on the device. Label anything that is generated. Prefer one-time purchases over subscriptions. Make the app feel at home on every Apple platform, not just the one I happened to start on. And keep each app small enough that I can still hold all of it in my head.</p>
 <p>None of these apps is trying to be everything. Each one tries to do one thing well and then get out of your way. If one of them earns a place on your home screen or in your menu bar, I'd love to hear about it.</p>
 <p>You'll find documentation, changelogs and privacy policies for every app at <a href="https://apps-h3p.com">apps-h3p.com</a>, the source of the open projects on <a href="https://github.com/h3pdesign">GitHub</a>, and all the App Store apps under <a href="https://apps.apple.com/us/developer/hilthart-pedersen/id1875942631">Hilthart Pedersen</a>.</p>
