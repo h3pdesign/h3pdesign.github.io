@@ -18,6 +18,7 @@ h2.subtitle{font-weight:400;font-size:22px;color:#6b6b6b;margin:0 0 32px}
 figure{margin:36px 0;text-align:center} img{max-width:100%;height:auto}
 figure img[src*="iphone"],figure img[src*="watch"]{max-height:640px;width:auto}
 figure img[src*="ipad"]{max-height:760px;width:auto}
+figure img[src*="icon-"]{width:96px;height:96px}
 figcaption{font:15px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:#6b6b6b;margin-top:10px}
 a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 </style>
@@ -51,7 +52,9 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <p>All the App Store apps are listed under <a href="https://apps.apple.com/us/developer/hilthart-pedersen/id1875942631">Hilthart Pedersen on the App Store</a>, and the documentation for each lives at <a href="https://apps-h3p.com">apps-h3p.com</a>.</p>
 <p>Now, one by one.</p>
 <h2>Neon Vision Editor</h2>
+<figure><img src="images/icon-neon.png" alt="Neon Vision Editor app icon"></figure>
 <p><em>Platforms: macOS, iPadOS, iOS, visionOS · Latest: 2.5.3 on GitHub, December 18, 2026</em></p>
+<p><a href="https://h3pdesign.github.io/Neon-Vision-Editor/">Website</a> · <a href="https://apps.apple.com/us/app/neon-vision-editor/id6758950965">App Store</a> · <a href="https://github.com/h3pdesign/Neon-Vision-Editor/releases">GitHub Releases</a></p>
 <p>Neon Vision Editor is the app I spend the most time in, because I write most of the other apps with it. It's a native editor for code, Markdown and plain notes, built around fast file access, readable text and a minimal editing surface. There's syntax highlighting, a minimap, project sidebars, Markdown and PDF cards, Git helpers and a script console on the Mac, and optional AI assistance that you control.</p>
 <figure><img src="images/neon-mac.png" alt="Neon Vision Editor on a MacBook Pro, editing Swift code"><figcaption>Neon Vision Editor on the Mac: code, minimap and project sidebar in one calm window.</figcaption></figure>
 <p>The December releases were all about Markdown and large projects. Version 2.5.1 moved the Markdown preview to Apple's swift-markdown parser, so nested lists, quotes and code blocks now render the way they do on GitHub. The preview handles footnotes, GitHub alerts like Note and Warning, and YAML front matter. You can tick a task by clicking its checkbox in the preview, paste an image into a saved document and have it stored in an assets folder, align a table with Format Table, and export the preview as HTML on every platform.</p>
@@ -60,13 +63,17 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/neon-iphone.png" alt="Neon Vision Editor on iPhone editing code"><figcaption>The same editor on iPhone, with the formatting toolbar under your thumb.</figcaption></figure>
 <p><strong>How it feels:</strong> that last fix is the kind of work I love and nobody notices. A slow launch in a big project is the sort of thing that makes you quietly stop using an editor. Making it disappear is more satisfying to me than any new feature.</p>
 <h2>GitBird</h2>
+<figure><img src="images/icon-gitbird.png" alt="GitBird app icon"></figure>
 <p><em>Platform: macOS · Latest: 2.1.10, October 25, 2026 · Free on GitHub</em></p>
+<p><a href="https://github.com/h3pdesign/GitBird">GitHub repository</a> · <a href="https://github.com/h3pdesign/GitBird/releases">Download from GitHub Releases</a> · <a href="https://apps-h3p.com/apps/gitbird/overview">Documentation</a></p>
 <p>GitBird lives in the macOS menu bar and keeps GitHub notifications and GitLab to-dos one click away. You can open, inspect, refresh, mark as read or mark as done, individually or in bulk, without opening a browser tab you'll forget to close.</p>
 <figure><img src="images/gitbird-mac.png" alt="GitBird notification popover on a MacBook Pro desktop"><figcaption>GitBird's popover: everything that needs you, nothing that doesn't.</figcaption></figure>
 <p>The October releases made bulk actions safer, with a confirmation inside the popup and progress for each item. There are now local filters for mentions, review requests and repositories, better recovery after a failed refresh, and clearer GitLab actions. Tokens live in the macOS Keychain and are only sent to the GitHub or GitLab hosts you configured, including self-managed GitLab. The app is signed, notarized and distributed through GitHub Releases.</p>
 <p><strong>How it feels:</strong> GitBird is a small app with a big effect on my day. I check it instead of my inbox, and that alone has made mornings quieter.</p>
 <h2>Liquid Record</h2>
+<figure><img src="images/icon-liquid-record.png" alt="Liquid Record app icon"></figure>
 <p><em>Platforms: iPhone, iPad · Latest: 1.6, December 2026</em></p>
+<p><a href="https://h3pdesign.github.io/Liquid-Record-Public/">Website</a> · <a href="https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944">App Store</a></p>
 <p>Liquid Record is an audio recorder shaped like a real field recorder. The timeline, level meters, record controls, transport dial, markers, notes, playback and export all live on one console, so you never hunt for a separate recorder tab while something is happening in front of you. It records WAV locally, works offline, and the App Store label says the developer collects no data.</p>
 <figure><img src="images/liquid-record-iphone.png" alt="Liquid Record console on iPhone"><figcaption>The Liquid Record console on iPhone: meters, transport and markers on one surface.</figcaption></figure>
 <p>The recent updates made the app much more than a recorder. You can transcribe on device and search inside transcripts, summaries, markers and notes. Find Speech sets trim points where the audio actually starts and ends. Transcribed takes export as SRT or WebVTT captions. Siri, Shortcuts and Spotlight can open and play recordings, and on supported devices Apple Intelligence suggests chapter markers from a timed transcript. Control Center and the Action button start a recording immediately, with a Live Activity on the Lock Screen and in the Dynamic Island. And since 1.5.1 you can drop markers at the playhead while reviewing an existing take.</p>
@@ -74,7 +81,9 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <p>One recording with playback is free. A one-time Full Access purchase unlocks everything else. There is no subscription, and there won't be.</p>
 <p><strong>How it feels:</strong> I wanted an app that feels like hardware. Turning the transport dial with your thumb should feel as definite as a physical control. When it does, the app disappears and you just record.</p>
 <h2>Metrics Data</h2>
+<figure><img src="images/icon-metrics-data.png" alt="Metrics Data app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Mac, Apple Watch · Latest: 1.1.5, November 25, 2026</em></p>
+<p><a href="https://h3pdesign.github.io/Metrics-Data-Public/">Website</a> · <a href="https://apps.apple.com/us/app/metrics-data/id6758959570">App Store</a></p>
 <p>Metrics Data shows your Google AdSense and GA4 numbers in a focused dashboard. You sign in with your own Google account using OAuth with PKCE, tokens stay in the Keychain, and the app only ever reads data from accounts you authorized. Pick 7, 30 or 90 days, this month or last month, and break results down by country, platform or ad unit.</p>
 <figure><img src="images/metrics-iphone.png" alt="Metrics Data overview on iPhone"><figcaption>Metrics Overview on iPhone, with today's focus KPI pinned.</figcaption></figure>
 <p>Version 1.1.5 brought a native Mac app, more useful weekly earnings digests, and correct local dates in CSV exports. The release before that arranged charts side by side on iPad and foldable iPhones, kept your chart selection when you fold, unfold or resize, and opened privacy and terms pages in your language.</p>
@@ -83,13 +92,17 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/metrics-watch.png" alt="Metrics Data on Apple Watch"><figcaption>Today's earnings on the wrist.</figcaption></figure>
 <p><strong>How it feels:</strong> this one started as a tool for myself, because I was tired of a heavy web dashboard to answer one question: how did today go? The Watch app answers it in half a second, and that still makes me smile.</p>
 <h2>Lingua Latina</h2>
+<figure><img src="images/icon-lingua-latina.png" alt="Lingua Latina app icon"></figure>
 <p><em>Platforms: iPhone, iPad · Latest: 1.8.6, December 7, 2026</em></p>
+<p><a href="https://h3pdesign.github.io/Lingua-Latina-Public/">Website</a> · <a href="https://apps.apple.com/us/app/lingua-latina/id6767503541">App Store</a></p>
 <p>Lingua Latina is a quiet place to study Latin. It brings a dictionary, morphology, grammar topics, sentence analysis and spaced-review study decks into one native app. You can ask a question about a form or a sentence directly, and the app checks its local offline database first, using an AI provider only when needed and only if you enabled one.</p>
 <figure><img src="images/lingua-latina-iphone.png" alt="Lingua Latina Ask screen on iPhone"><figcaption>Ask directly: look up "puella" and get meaning, principal parts and morphology.</figcaption></figure>
 <p>The latest release keeps context across AI follow-up questions and explains provider readiness better in Offline Only mode. Before that, 1.8.3 brought two-column Grammar and Study views on the large inner display of foldable iPhones, remembered your tab when you fold or unfold, kept Dictionary results when you switch tabs, and improved battery life by loading grammar, citations and sources only once per launch. Translation checks also got stricter about omitted sentences, questions and negation, and AI translations are clearly marked.</p>
 <p><strong>How it feels:</strong> Latin rewards patience, and I wanted the app to have the same temperament. No streaks, no confetti, no pressure. Just a clear answer and a reason to come back tomorrow.</p>
 <h2>Morphia</h2>
+<figure><img src="images/icon-morphia.png" alt="Morphia app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Apple Watch · Latest: 1.4.0, November 25, 2026</em></p>
+<p><a href="https://h3pdesign.github.io/Morphia-Public/">Website</a> · <a href="https://apps.apple.com/us/app/morphia-living-art/id6833573410">App Store</a></p>
 <p>Morphia is the most playful thing I've made. Every canvas is a real biology simulation: Turing's reaction-diffusion grows animal coats, flocking rules turn into a starling murmuration, chromatophores ripple like cuttlefish skin. You touch, drag and hold to shape them, and each mode comes with "Why?" cards, a sourced deep dive and a quiz.</p>
 <figure><img src="images/morphia-iphone-sunflower.png" alt="Morphia Sunflower mode on iPhone, a golden phyllotaxis spiral"><figcaption>Sunflower: phyllotaxis, the golden-angle spiral that packs a seed head, grown live on your iPhone.</figcaption></figure>
 <p>Version 1.4.0 added three new living systems: Heart Waves, Ant Trails and Bacterial Colony, each with goals, source notes, a quiz and an Apple Watch version. Version 1.2 had already brought Slime Mould, Fireflies and Sunflower, an "Aim for" card that shows your next goal with a live meter, ten game modes with stars and endless Expeditions, and Game Center achievements. Your works save to a local gallery and are reproducible from their parameters and seed, and you can export PNGs and time-lapse videos.</p>
@@ -97,13 +110,17 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <p>Morphia follows Reduce Motion and has its own Reduce flashing setting. It's free to start, with a one-time Studio unlock.</p>
 <p><strong>How it feels:</strong> I could watch the Coats mode for hours. There's something humbling about a pair of simple equations producing a leopard. Building Morphia reminded me that software can be beautiful without being useful, and that sometimes being beautiful is the use.</p>
 <h2>Image Sorter</h2>
+<figure><img src="images/icon-image-sorter.png" alt="Image Sorter app icon"></figure>
 <p><em>Platform: macOS · Latest: 1.1, December 5, 2026</em></p>
+<p><a href="https://h3pdesign.github.io/Image-Sorter-AI-Public/">Website</a> · <a href="https://apps.apple.com/us/app/image-sorter-ai/id6832581913">Mac App Store</a></p>
 <p>Image Sorter is a deliberate queue for images. Drop in a folder of screenshots, scans and photos, and the app suggests a category and a readable file name for each one, using Apple Intelligence locally where it's available. You review the uncertain ones, adjust naming templates and duplicate rules, and sort everything in one pass. A separate library window lets you browse and preview what's already sorted.</p>
 <figure><img src="images/image-sorter-mac.png" alt="Image Sorter review queue on a MacBook Pro"><figcaption>The review queue: every suggestion with its category, new name and confidence before anything moves.</figcaption></figure>
 <p>Version 1.1 lets you import entire folders, recategorize several images at once, and preview a selection with Quick Look. From version 1.4 on, the app is free to download with a 7-day trial, and unlimited sorting is a one-time Image Sorter Pro purchase.</p>
 <p><strong>How it feels:</strong> I don't trust software that moves my files without asking. Image Sorter is built on that distrust: nothing happens until you've seen it, and there's always undo.</p>
 <h2>Vistral</h2>
+<figure><img src="images/icon-vistral.png" alt="Vistral app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Apple Watch · Latest: 1.4.0, December 14, 2026</em></p>
+<p><a href="https://h3pdesign.github.io/Vistral-Public/">Website</a> · <a href="https://apps.apple.com/us/app/vistral/id6759879882">App Store</a></p>
 <p>Vistral turns the data you choose (health, finances, reading, travel) into private, explainable dashboards. There's no account and no ad tracking, the raw data stays on your device, and every insight shows its method, basis and confidence. Gaps in your data are shown as gaps, not quietly turned into zeros.</p>
 <figure><img src="images/vistral-iphone.png" alt="Vistral dashboard on iPhone"><figcaption>Your statistics overview: income, sleep, focus, books, flights and routes, each with its own trend.</figcaption></figure>
 <p>The 1.4 release blends each metric's colour into a theme gradient in the Archive, Midnight, Atlas and Imperial themes, while Increased Contrast switches charts back to solid colours. Version 1.3 added an optional 7-day average in detail charts, shown only where at least four of seven days were recorded, plus labels for highest and lowest values and a median line in distributions. VoiceOver chart summaries include the average too. Earlier, Subscription Watch learned to flag recurring charges that may have ended.</p>
@@ -111,7 +128,9 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/vistral-watch.png" alt="Vistral signals on Apple Watch"><figcaption>Signals on Apple Watch.</figcaption></figure>
 <p><strong>How it feels:</strong> "explainable" is the word I care about most here. If a chart tells you something about your life, you deserve to know how it got there.</p>
 <h2>Broadside</h2>
+<figure><img src="images/icon-broadside.png" alt="Broadside app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Mac · Latest: 1.5.0 on iPhone, December 16, 2026</em></p>
+<p><a href="https://h3pdesign.github.io/Broadside-Public/">Website</a> · <a href="https://apps.apple.com/us/app/broadside-newspaper/id6839681018">App Store</a></p>
 <p>Broadside sets your RSS and Atom feeds, Feedly and X timeline as a newspaper: a lead story with its picture, balanced columns and an In Brief section, in serif type on paper-coloured stock. You read the news you already follow, but calmly, once or twice a day, the way a paper used to arrive.</p>
 <figure><img src="images/broadside-iphone.png" alt="Broadside front page on iPhone"><figcaption>The Broadside: your feeds as a morning paper.</figcaption></figure>
 <p>Version 1.5 lets you design your own masthead, adds NewsBlur sync, and makes setup simpler for BazQux, hosted Miniflux and FreshRSS. Feedly subscribers can import their OPML directly. Version 1.1 had already brought scheduled editions and kept one busy feed from dominating the front page.</p>
@@ -121,7 +140,9 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <p>Coming next in 1.6: CarPlay reads your headlines aloud, a Share to Broadside extension, sections by topic, merged duplicate stories, a printable PDF edition, and an E-Ink theme.</p>
 <p><strong>How it feels:</strong> I built Broadside because I missed the feeling of finishing the news. An infinite feed never ends. A newspaper does, and that ending is a gift.</p>
 <h2>History Vision</h2>
+<figure><img src="images/icon-history-vision.png" alt="History Vision app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Mac, Apple Watch · Latest: 1.1 (Mac 1.1.1), December 2026</em></p>
+<p><a href="https://h3pdesign.github.io/History-Vision-Public/">Website</a> · <a href="https://apps.apple.com/us/app/history-vision/id6811299487">App Store</a></p>
 <p>History Vision is a historical library that takes its sources seriously. It moves from a curated Discover page into more than two thousand source-labelled articles, research tools, and a dense chronology of sourced events and intervals. Every article shows where its claims come from, and generated text is always labelled as generated.</p>
 <figure><img src="images/history-vision-iphone.png" alt="History Vision Discover on iPhone"><figcaption>Discover: featured reads balanced across periods and regions.</figcaption></figure>
 <p>Version 1.1 lets you add your own people and events to the timeline, with clearly labelled on-device write-ups, improves how dates are interpreted, and expands the sourced catalogue. The Mac received the same features in 1.1.1.</p>
@@ -130,7 +151,9 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/history-vision-watch.png" alt="History Vision on Apple Watch"><figcaption>A daily read on Apple Watch, fully offline.</figcaption></figure>
 <p><strong>How it feels:</strong> history is full of confident sentences that turn out to be wrong. I wanted an app that is comfortable saying "the sources disagree", and History Vision is my attempt.</p>
 <h2>Votum</h2>
+<figure><img src="images/icon-votum.png" alt="Votum app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Apple Watch, Web · Latest: 1.0.0, December 16, 2026</em></p>
+<p><a href="https://h3pdesign.github.io/votum-data/">Website</a> · <a href="https://h3pdesign.github.io/votum-data/app/">Web app</a> · <a href="https://apps.apple.com/us/app/votum-politik-umfragen/id6847513547">App Store</a></p>
 <p>Votum is the newest app in the family, released just a few days ago. It collects every poll for the German Bundestag, all sixteen state parliaments and the European Parliament, and turns them into one weighted trend, with seat projections, coalitions and a majority check for the government. Before each scheduled election, it runs a forecast with 2,000 simulations. Every source is in the open.</p>
 <figure><img src="images/votum-iphone.png" alt="Votum latest polls on iPhone"><figcaption>The newest polls, with every institute and sample size listed.</figcaption></figure>
 <p>The first release also includes insights on momentum, house effects and institute accuracy, laws from the Bundestag and the Landtag of Saxony-Anhalt with optional voting via iCloud, widgets, an Apple Watch app, an election calendar and five languages. There's no account, no ads and no tracking.</p>
@@ -139,11 +162,15 @@ a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
 <figure><img src="images/votum-web.png" alt="Votum web version on a MacBook Pro"><figcaption>The web version shows the same data and calculations in any browser.</figcaption></figure>
 <p><strong>How it feels:</strong> polls are noisy, and headlines love the noise. Votum is my small contribution to reading them with a bit more patience, and it was the most demanding data project I've shipped.</p>
 <h2>Release Assistant</h2>
+<figure><img src="images/icon-release-assistant.png" alt="Release Assistant app icon"></figure>
 <p><em>Platform: macOS · Status: internal alpha</em></p>
+<p><a href="https://apps-h3p.com/apps/release-assistant/overview">Documentation</a> · not on the App Store</p>
 <p>Release Assistant is the tool that ships the other tools. It wraps my release pipeline for Xcode projects in guardrails: it checks the repository and workflow readiness, rejects invalid tags and dates, verifies GitHub authentication, runs a dry run before the real thing, and handles notarized builds on hosted or self-hosted runners. Every run writes an audit log.</p>
 <figure><img src="images/release-assistant-mac.png" alt="Release Assistant on a MacBook Pro"><figcaption>Release Assistant: every check visible before anything is published.</figcaption></figure>
 <p>It's not public yet, and it may never be a product. But it's the reason I can release a dozen apps without dreading release day.</p>
 <h2>Coming next: Prismwake</h2>
+<figure><img src="images/icon-prismwake.png" alt="Prismwake app icon"></figure>
+<p><a href="https://h3pdesign.github.io/Prismwake-Public/">Website</a> · in development</p>
 <p>One more app is in development. Prismwake compares downloads, sales, proceeds and subscriber activity across an App Store portfolio, all analysed on device with direct requests to Apple. As you can imagine, it scratches an itch I have with twelve apps.</p>
 <figure><img src="images/prismwake-iphone.png" alt="Prismwake trends on iPhone"><figcaption>An early look at Prismwake's trends view, with demo data.</figcaption></figure>
 <h2>What ties it together</h2>
