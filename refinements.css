@@ -113,3 +113,7 @@
 .project.app-card[data-project='vistral'] { --app-tint: var(--panel); }
 .daily-feature-card[data-project='vistral'] { --daily-tint: var(--panel); }
 .repo-vistral { --repo-wash: #bfe9e2; }
+.project-image.viewlib { background: var(--panel); }
+.project-image.viewlib > picture img { object-fit: contain; object-position: center; }
+.project.app-card[data-project='viewlib'] { --app-tint: var(--panel); }
+.daily-feature-card[data-project='viewlib'] { --daily-tint: var(--panel); }
