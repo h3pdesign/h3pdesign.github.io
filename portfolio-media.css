@@ -256,6 +256,7 @@ section[id] { scroll-margin-top: 96px; }
 .daily-feature:has(.daily-feature-card + .daily-feature-card) .project-meta { margin-top: 0; }
 .project-image.apps-portal,
 .project-image.voyages,
+.project-image.maphistory,
 .project-image.gitbird,
 .project-image.lingua {
   background: #dfe9e7;
@@ -285,6 +286,7 @@ section[id] { scroll-margin-top: 96px; }
 
 .project-image.apps-portal img,
 .project-image.voyages img,
+.project-image.maphistory img,
 .project-image.gitbird img,
 .project-image.lingua img {
   width: 100%;
@@ -330,6 +332,7 @@ section[id] { scroll-margin-top: 96px; }
 .project-image.lingua img { object-position: 50% 29%; }
 .project:hover .project-image.apps-portal img,
 .project:hover .project-image.voyages img,
+.project:hover .project-image.maphistory img,
 .project:hover .project-image.gitbird img,
 .project:hover .project-image.lingua img { transform: scale(1.025); }
 .project:hover .project-image.metrics img { transform: scale(1.025); }
