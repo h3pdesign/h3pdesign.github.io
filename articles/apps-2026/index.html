@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Native by Default, Human by Design: A Tour of Every App I Ship in 2026</title>
-<meta name="description" content="Twelve native apps for Mac, iPhone, iPad, Apple Watch and Vision Pro, what changed in them this year, and why I keep building small, focused software">
+<meta name="description" content="Fifteen apps for Mac, iPhone, iPad, Apple Watch, Vision Pro and the web, what changed in them this year, and why I keep building small, focused software">
 <meta property="og:title" content="Native by Default, Human by Design: A Tour of Every App I Ship in 2026">
-<meta property="og:description" content="Twelve native apps for Mac, iPhone, iPad, Apple Watch and Vision Pro, what changed in them this year, and why I keep building small, focused software">
-<meta property="og:image" content="images/cover.png">
+<meta property="og:description" content="Fifteen apps for Mac, iPhone, iPad, Apple Watch, Vision Pro and the web, what changed in them this year, and why I keep building small, focused software">
+<meta property="og:image" content="https://h3pdesign.github.io/articles/apps-2026/images/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="author" content="Hilthart Pedersen">
 <style>
 body{margin:0;background:#fff;color:#242424;font:20px/1.6 Charter,Georgia,"Times New Roman",serif}
@@ -27,9 +28,9 @@ html{scroll-behavior:smooth}
 <body>
 <article>
 <h1>Native by Default, Human by Design: A Tour of Every App I Ship in 2026</h1>
-<h2 class="subtitle">Twelve native apps for Mac, iPhone, iPad, Apple Watch and Vision Pro, what changed in them this year, and why I keep building small, focused software</h2>
-<figure><img src="images/cover.png" alt="Twelve h3p app icons"></figure>
-<p>This year I sent twelve apps to Apple platforms. Some are developer tools I needed myself. Others started as small experiments that got out of hand. They share no code base and no business model, but they share a few convictions, and those convictions are the reason this article exists.</p>
+<h2 class="subtitle">Fifteen apps for Mac, iPhone, iPad, Apple Watch, Vision Pro and the web, what changed in them this year, and why I keep building small, focused software</h2>
+<figure><img src="images/cover.jpg" width="2400" height="1260" alt="MapHistory on a MacBook Pro, Gallarium on iPad and iPhone and Prismwake on iPhone, above the icons of all fifteen h3p apps"></figure>
+<p>This article covers the fifteen apps I worked on this year. Most are on the App Store or on their way there, and one lives mainly in the browser. Some are developer tools I needed myself. Others started as small experiments that got out of hand. They share no code base and no business model, but they share a few convictions, and those convictions are the reason this article exists.</p>
 <p>I wanted to write down, in one place, what each app does, what changed in its latest release, and how it feels to build it. Partly so you can find something useful. Partly so I can look back in a year and see whether I kept my promises.</p>
 <h2 id="contents">Contents</h2>
 <ul>
@@ -45,13 +46,14 @@ html{scroll-behavior:smooth}
 <li><a href="#vistral">Vistral</a></li>
 <li><a href="#broadside">Broadside</a></li>
 <li><a href="#history-vision">History Vision</a></li>
+<li><a href="#maphistory">MapHistory</a></li>
 <li><a href="#votum">Votum</a></li>
 <li><a href="#release-assistant">Release Assistant</a></li>
 <li><a href="#coming-next-prismwake">New: Prismwake</a></li>
 <li><a href="#what-ties-it-together">What ties it together</a></li>
 </ul>
 <h2 id="the-overview">The overview</h2>
-<p>I'm an independent developer in Copenhagen. Everything I make is native Swift: SwiftUI where it fits, AppKit and UIKit where it doesn't. The motto on my GitHub profile is "Native by default. Human by design.", and I try to take both halves seriously.</p>
+<p>I'm an independent developer in Copenhagen. Almost everything I make is native Swift: SwiftUI where it fits, AppKit and UIKit where it doesn't. MapHistory, an atlas for the web, is the exception. The motto on my GitHub profile is "Native by default. Human by design.", and I try to take both halves seriously.</p>
 <p><strong>Native by default</strong> means the app should feel like it belongs on the device. It should respect system fonts, Dynamic Type, dark mode, VoiceOver, keyboard shortcuts and the way a Mac differs from an iPad. It should be fast on cold launch and not ship a web view pretending to be an app.</p>
 <p><strong>Human by design</strong> means the app should be calm. No dark patterns, no account walls when an account isn't needed, no tracking. Most of these apps list <em>Data Not Collected</em> on the App Store, and that's a design decision, not a marketing line. When an app uses AI, the AI is optional, labelled, and as often as possible on device.</p>
 <p>Here is the whole family at a glance:</p>
@@ -67,8 +69,10 @@ html{scroll-behavior:smooth}
 <li><strong>Vistral</strong>: private, explainable dashboards for the data you choose to explore</li>
 <li><strong>Broadside</strong>: your RSS, Feedly and X feeds set as a daily newspaper</li>
 <li><strong>History Vision</strong>: a source-aware history library with timelines and a Watch companion</li>
+<li><strong>MapHistory</strong>: historic maps on 3D terrain and globes, in the browser</li>
 <li><strong>Votum</strong>: German and European polls, seats and coalitions, in the app and on the web</li>
 <li><strong>Release Assistant</strong>: guarded release workflows for my own Xcode projects</li>
+<li><strong>Prismwake</strong>: App Store downloads, proceeds and subscriptions, analysed on device</li>
 </ul>
 <p>All the App Store apps are listed under <a href="https://apps.apple.com/us/developer/hilthart-pedersen/id1875942631">Hilthart Pedersen on the App Store</a>, and the documentation for each lives at <a href="https://apps-h3p.com">apps-h3p.com</a>.</p>
 <p>Now, one by one.</p>
@@ -141,11 +145,12 @@ html{scroll-behavior:smooth}
 <h2 id="gallarium">Gallarium</h2>
 <figure><img src="images/icon-gallarium.png" alt="Gallarium app icon"></figure>
 <p><em>Platforms: macOS, iOS, iPadOS · Version 1.0 coming soon</em></p>
-<p><a href="https://h3pdesign.github.io/gallarium/">Website</a></p>
+<p><a href="https://h3pdesign.github.io/gallarium/">Website</a> · <a href="https://testflight.apple.com/join/Hw9WbMkM">TestFlight beta</a></p>
 <p>Gallarium is the image library I wanted after building Image Sorter. Where Image Sorter is a queue you work through, Gallarium is a place you look. Photos, screenshots, illustrations, scans and references fill the window in a masonry gallery with only a hairline between them, so you see pictures instead of file names.</p>
 <figure><img src="images/gallarium-devices.webp" alt="Gallarium on iPad, Mac and iPhone, each showing the masonry gallery"><figcaption>One library on Mac, iPad and iPhone: masonry, grid, rows or list, in any tile size.</figcaption></figure>
 <p>With Gallarium Pro, Apple Intelligence suggests a title, tags and up to three categories for each image, and Smart Rename gives the files clear names from your own template. Highlights picks your best images and wallpapers, and smart collections fill themselves by camera, date, place or tag. Everything runs on your device. An Edit tab brings Lightroom-style adjustments, a histogram, presets and .cube LUTs, and iCloud sync carries titles, tags and collections across Mac, iPhone and iPad.</p>
 <figure><img src="images/gallarium-iphone.webp" alt="The Library on iPhone with a large Highlights card and tiles for All Images, Favorites, Unsorted and Rediscover"><figcaption>The Library on iPhone: collections, types, categories and tags on one page.</figcaption></figure>
+<p>Next up is Pick Photos, a Pro feature for choosing the best shots from a RAW shoot. It is in internal testing now and will follow after version 1.0.</p>
 <p>Viewing, adding, searching and collecting images is free. Pro is a single payment for all three platforms, with Family Sharing and a 7-day trial that ends by itself. No account, no ads, no tracking.</p>
 <p><strong>How it feels:</strong> Gallarium is the quiet sibling of Image Sorter. It does the tidy work in the background, so the only thing left on screen is the pictures.</p>
 <h2 id="vistral">Vistral</h2>
@@ -181,6 +186,17 @@ html{scroll-behavior:smooth}
 <figure><img src="images/history-vision-mac.png" alt="History Vision timeline on a MacBook Pro"><figcaption>The timeline on the Mac.</figcaption></figure>
 <figure><img src="images/history-vision-watch.png" alt="History Vision on Apple Watch"><figcaption>A daily read on Apple Watch, fully offline.</figcaption></figure>
 <p><strong>How it feels:</strong> history is full of confident sentences that turn out to be wrong. I wanted an app that is comfortable saying "the sources disagree", and History Vision is my attempt.</p>
+<h2 id="maphistory">MapHistory</h2>
+<figure><img src="images/icon-maphistory.png" alt="MapHistory app icon"></figure>
+<p><em>Platform: Web · Live · Mac and Apple TV versions in the repository</em></p>
+<p><a href="https://h3pdesign.github.io/MapHistory/">Website and web app</a> · <a href="https://github.com/h3pdesign/MapHistory">GitHub repository</a></p>
+<p>MapHistory lays old maps over real terrain. Choose Aarhus, Bryrup or Rügen, pick a historic sheet, and the engraved roads and shorelines bend over the hills they once described. Then fade in the modern map and see what has moved. In Aarhus, that means watching the harbour grow into the bay. More than four thousand archaeological records can be switched on over the same ground.</p>
+<figure><img src="images/maphistory-mac-terrain.webp" alt="A map of Aarhus County from around 1900 draped over 3D terrain in MapHistory" loading="lazy"><figcaption>Aarhus County around 1900, draped over today's elevation data.</figcaption></figure>
+<p>From there it grew into a small atlas. Discovering the World follows 90 expeditions across a globe that wears Henry Roberts's chart from 1784, including all three of Cook's voyages. History of the World places events on a timeline that begins in Egypt.</p>
+<figure><img src="images/maphistory-mac-globe.webp" alt="Cook's three voyages across the Pacific on a globe with a chart from 1784" loading="lazy"><figcaption>Cook's three voyages on the 1784 chart.</figcaption></figure>
+<p>Waterloo plays the battle in 18 phases on a 3D model of the field, with a report for each formation. The atlas works in English and German, and you can bring your own maps, elevation data and 3D models. Routes and troop positions are reconstructions, and the app says so.</p>
+<figure><img src="images/maphistory-mac-waterloo.webp" alt="The battlefield of Waterloo as a 3D model with troop positions and a list of battle phases" loading="lazy"><figcaption>Waterloo at six in the morning, before the first shot.</figcaption></figure>
+<p><strong>How it feels:</strong> an old map looks flat and finished until you put the hills back under it. Then you see why the road bends where it does.</p>
 <h2 id="votum">Votum</h2>
 <figure><img src="images/icon-votum.png" alt="Votum app icon"></figure>
 <p><em>Platforms: iPhone, iPad, Apple Watch, Web · Latest: 1.0.0, December 16, 2026</em></p>
@@ -201,10 +217,15 @@ html{scroll-behavior:smooth}
 <p>It's not public yet, and it may never be a product. But it's the reason I can release a dozen apps without dreading release day.</p>
 <h2 id="coming-next-prismwake">New: Prismwake</h2>
 <figure><img src="images/icon-prismwake.png" alt="Prismwake app icon"></figure>
-<p><a href="https://h3pdesign.github.io/Prismwake-Public/">Website</a> · <a href="https://apps.apple.com/us/app/prismwake-app-analytics/id6849141037">App Store</a></p>
-<p><em>Update, December 21, 2026: Prismwake is now live on the App Store.</em></p>
-<p>The newest app in the family. Prismwake compares downloads, sales, proceeds and subscriber activity across an App Store portfolio, all analysed on device with direct requests to Apple. As you can imagine, it scratches an itch I have with twelve apps.</p>
-<figure><img src="images/prismwake-iphone.png" alt="Prismwake trends on iPhone"><figcaption>An early look at Prismwake's trends view, with demo data.</figcaption></figure>
+<p><em>Platforms: iPhone, iPad, Mac, with an Apple Watch companion · Latest: 1.0.0, December 21, 2026</em></p>
+<p><a href="https://h3pdesign.github.io/Prismwake-Public/">Website</a> · <a href="https://apps.apple.com/us/app/prismwake-app-analytics/id6849141037">App Store</a> · <a href="https://apps-h3p.com/apps/prismwake/overview">Documentation</a></p>
+<p>The newest app in the family. Prismwake compares downloads, sales, proceeds and subscriber activity across an App Store portfolio, all analysed on device with direct requests to Apple. As you can imagine, it scratches an itch I have with this many apps.</p>
+<figure><img src="images/prismwake-iphone.png" alt="Prismwake trends on iPhone"><figcaption>Trends: daily downloads with a 30-day average, shown with demo data.</figcaption></figure>
+<p>Analytics follows a change from impressions to page views to first downloads, by app, device and storefront. Revenue keeps customer sales and developer proceeds apart, with trials, refunds and monthly cohorts beside them. Actions turns that into a test: write down one change, set a target, and compare the result with your baseline.</p>
+<figure><img src="images/prismwake-iphone-markets.webp" alt="Prismwake Markets on iPhone with a world map of storefronts" loading="lazy"><figcaption>Markets: storefronts on a world map, with demo data.</figcaption></figure>
+<figure><img src="images/prismwake-watch.webp" alt="Prismwake on Apple Watch showing seven days of app units" loading="lazy"><figcaption>The week on Apple Watch.</figcaption></figure>
+<p>You can explore a fictional portfolio before connecting anything. For live reports, your private key stays in the Keychain. Prismwake is free for two active apps, and the optional Prismwake Plus unlocks all apps and themes.</p>
+<p><strong>How it feels:</strong> a download chart tells you that something happened. Prismwake is my attempt at the next question: what changed, and what should I try now?</p>
 <h2 id="what-ties-it-together">What ties it together</h2>
 <p>Looking at the list, I notice the same few ideas over and over. Keep data on the device. Label anything that is generated. Prefer one-time purchases over subscriptions. Make the app feel at home on every Apple platform, not just the one I happened to start on. And keep each app small enough that I can still hold all of it in my head.</p>
 <p>None of these apps is trying to be everything. Each one tries to do one thing well and then get out of your way. If one of them earns a place on your home screen or in your menu bar, I'd love to hear about it.</p>
