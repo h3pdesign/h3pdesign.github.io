@@ -28,7 +28,7 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="#main"><picture><source srcset="../assets/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="../assets/icon.png" width="36" height="36" alt=""></picture>Gallarium</a>
-      <nav aria-label="Hauptnavigation"><a href="#features">Funktionen</a><a href="#screenshots">Bilder</a><a href="#pro">Pro</a><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
+      <nav aria-label="Hauptnavigation"><a href="#features">Funktionen</a><a href="#editing">Bearbeiten</a><a href="#pro">Pro</a><a href="#faq">Fragen</a><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
       <a class="lang" href="../" hreflang="en" lang="en">English</a>
     </div>
   </header>
@@ -40,46 +40,207 @@
           <p class="kicker">Bildbibliothek für Mac, iPhone und iPad</p>
           <h1>Sieh deine Bilder, nicht ihre Dateinamen.</h1>
           <p class="lede">Gallarium füllt das Fenster mit deinen Fotos, Screenshots, Illustrationen und Vorlagen, nur mit haarfeinen Abständen dazwischen. Apple Intelligence kann sie benennen und sortieren, direkt auf deinem Gerät.</p>
-          <!-- When the app is out: replace this line with a link of class "button primary" to the App Store, and add the apple-itunes-app meta tag. -->
-          <div class="actions"><span class="button soon">Bald im App Store</span><a class="button coffee" href="https://buymeacoffee.com/h3pdesign" target="_blank" rel="noopener noreferrer" aria-label="Spendier mir einen Kaffee (öffnet in neuem Tab)"><svg class="cup" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V9Zm12 1.5h1a2.3 2.3 0 0 1 0 4.6h-1.1M8.5 3v2.5M12 3v2.5"/></svg><span>Spendier mir einen Kaffee</span></a></div>
-          <p class="note">Für macOS 26, iOS 26 und iPadOS 26 oder neuer. Die App ist auf Englisch.</p>
+          <!-- When the app is out: replace the TestFlight and "soon" buttons with a link of class "button primary" to the App Store, and add the apple-itunes-app meta tag. -->
+          <div class="actions"><a class="button primary" href="https://testflight.apple.com/join/Hw9WbMkM" target="_blank" rel="noopener noreferrer">Mit TestFlight testen<span class="sr"> (öffnet in neuem Tab)</span></a><span class="button soon">Bald im App Store</span><a class="button coffee" href="https://buymeacoffee.com/h3pdesign" target="_blank" rel="noopener noreferrer" aria-label="Spendier mir einen Kaffee (öffnet in neuem Tab)"><svg class="cup" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V9Zm12 1.5h1a2.3 2.3 0 0 1 0 4.6h-1.1M8.5 3v2.5M12 3v2.5"/></svg><span>Spendier mir einen Kaffee</span></a></div>
+          <p class="note">Für macOS 26, iOS 26 und iPadOS 26 oder neuer. Auf Deutsch und Englisch.</p>
         </div>
         <img class="phone" src="../assets/iphone-gallery.webp" width="800" height="1658" fetchpriority="high" alt="Gallarium auf dem iPhone: eine Masonry-Galerie mit drei Spalten voller Reisefotos, Karten und Illustrationen.">
       </div>
     </section>
-    <section id="features" class="wrap">
-      <h2>Ein ruhiger Ort für alles, was du sammelst</h2>
+    <section id="why" class="wrap">
+      <h2>Bilder sammeln sich schneller an, als man sie benennt</h2>
+      <div class="columns"><p>Ein Ordner voller Downloads, Screenshots aus einem ganzen Jahr, Scans alter Fotos, Vorlagen für das nächste Projekt. Die meisten heißen IMG_4021 oder Bildschirmfoto 2026-08-14. Wer eins davon sucht, muss alle öffnen.</p><p>Gallarium macht daraus etwas, das man gern durchsieht. Du siehst alle Bilder auf einmal, jedes in seiner eigenen Form. Wenn du möchtest, beschreibt, benennt und sortiert Apple Intelligence sie, während du weiterstöberst. Die Dateien können dabei genau dort bleiben, wo sie sind.</p></div>
+    </section>
+    <section id="steps" class="wrap rule">
+      <h2>Vom Ordner zur Mediathek</h2>
+      <ol class="steps">
+        <li><h3>Hinzufügen</h3><p>Zieh Bilder hinein, setz sie ein oder füge einen ganzen Ordner hinzu. Dateien werden kopiert oder bleiben an ihrem Ort.</p></li>
+        <li><h3>Sortieren</h3><p>Gallarium fragt, bevor es Bilder analysiert. Danach hat jedes einen Titel, Tags, eine Zusammenfassung und bis zu drei Kategorien.</p></li>
+        <li><h3>Ansehen</h3><p>Stöbere in der Masonry-Galerie, suche nach Wörtern oder Farben oder lass dir in den Highlights die besten zeigen.</p></li>
+        <li><h3>Verwenden</h3><p>Bearbeite ein Bild, sichere eine Kopie oder exportiere eine ganze Sammlung in geordnete Ordner.</p></li>
+      </ol>
+    </section>
+    <section id="features" class="wrap rule">
+      <h2>Eine Galerie, die sich zurückhält</h2>
+      <p class="intro">Die Bilder füllen das Fenster, nur mit haarfeinen Abständen dazwischen. Wie dicht, wie groß und wie ruhig es aussieht, entscheidest du.</p>
+      <figure class="wide"><img src="../assets/mac-gallery.webp" width="1600" height="977" loading="lazy" decoding="async" alt="Die Gallarium-Galerie auf dem Mac mit fünf Spalten unterschiedlich hoher Reisefotos, Karten und Illustrationen."><figcaption><strong>Randlos auf dem Mac</strong><span>Hohe und breite Bilder behalten ihre Form. Nichts wird auf ein Quadrat zugeschnitten.</span></figcaption></figure>
       <div class="features">
-        <div><h3>Eine Galerie, die sich zurückhält</h3><p>Masonry, Raster, Reihen oder Liste, mit Kacheln in jeder Größe, auf hellem oder dunklem Hintergrund. Jedes Bild lässt sich groß öffnen und zoomen.</p></div>
-        <div><h3>Für dich sortiert</h3><p>Apple Intelligence schlägt Titel, Tags und bis zu drei Kategorien vor. Smart Rename gibt Dateien klare Namen nach deiner eigenen Vorlage.</p></div>
-        <div><h3>Highlights</h3><p>Deine besten Bilder, ausgewählt nach Qualität und emotionaler Wirkung, dazu eine eigene Auswahl an Hintergrundbildern für Mac und iPhone.</p></div>
-        <div><h3>Erkennt, was es vor sich hat</h3><p>Gallarium unterscheidet Fotos, Screenshots, Illustrationen, Scans und KI-Bilder und zeigt Kamera, Objektiv und Belichtung.</p></div>
-        <div><h3>Deine Dateien bleiben deine</h3><p>Kopiere Bilder in die Mediathek oder lass sie in ihren Ordnern. Hinzugefügte Ordner behalten ihre Unterordner, und neue Dateien erscheinen von selbst.</p></div>
-        <div><h3>Bleibt ordentlich</h3><p>Intelligente Sammlungen füllen sich nach Regeln wie Kamera, Datum, Ort oder Tag. Gallarium findet auch gleiche und ähnliche Bilder.</p></div>
-        <div><h3>Bearbeiten wie in der Fotografie</h3><p>Ein Live-Histogramm und Regler wie in Lightroom: Weißabgleich, Tonwerte, Gradationskurve, Farbmischer, Color Grading, Körnung, Ausrichten und Zuschneiden. „Kopie sichern“ lässt das Original unverändert.</p></div>
-        <div><h3>Looks und Presets</h3><p>Importiere .cube-LUTs und mische sie stufenlos ein. Sichere deine Bearbeitung als Preset für andere Bilder oder als LUT für andere Apps.</p></div>
-        <div><h3>Auf all deinen Geräten</h3><p>Die optionale iCloud-Synchronisierung hält Titel, Tags, Sammlungen und kopierte Bilder auf Mac, iPhone und iPad aktuell. Auf dem Mac öffnet die Leertaste einen randlosen Viewer.</p></div>
+        <div><h3>Vier Layouts</h3><p>Masonry lässt jedem Bild seine Form. Raster, Zeilen im Blocksatz und eine sortierbare Liste sind nur ein Menü entfernt.</p></div>
+        <div><h3>Kacheln in jeder Größe</h3><p>Nimm den Regler oder ⌘+ und ⌘− auf dem Mac, zwei Finger auf iPhone und iPad, oder leg die Zahl der Spalten fest.</p></div>
+        <div><h3>Dein Stil</h3><p>Stell Abstand, Eckenradius und einen hellen oder dunklen Hintergrund ein. Titel erscheinen immer, beim Darüberfahren oder nie.</p></div>
+        <div><h3>Zum Ansehen gemacht</h3><p>Öffne ein Bild groß, zoome hinein und blättere mit den Pfeiltasten oder einer Wischgeste weiter.</p></div>
+        <div><h3>Leertaste wie bei Quick Look</h3><p>Auf dem Mac öffnet die Leertaste das ausgewählte Bild in einem randlosen Fenster über deiner Arbeit.</p></div>
+        <div><h3>Öffnet Dateien aus dem Finder</h3><p>Öffne ein Bild mit Gallarium und blättere durch seinen Ordner, ohne etwas zur Mediathek hinzuzufügen.</p></div>
       </div>
     </section>
-    <section id="screenshots" class="wrap">
-      <h2>Schau genauer hin</h2>
-      <p class="intro">Bilder aus der App mit Beispielbildern. Die App selbst ist auf Englisch.</p>
-      <figure class="wide"><img src="../assets/mac-gallery.webp" width="1600" height="977" loading="lazy" decoding="async" alt="Die Gallarium-Galerie auf dem Mac mit fünf Spalten unterschiedlich hoher Reisefotos, Karten und Illustrationen."><figcaption><strong>Randlos auf dem Mac</strong><span>Stell die Kachelgröße mit einem Regler ein und suche nach Text, Farbe oder Bildtyp.</span></figcaption></figure>
-      <figure class="wide flip"><img src="../assets/mac-highlights.webp" width="1600" height="977" loading="lazy" decoding="async" alt="Highlights auf dem Mac: sechs ausgewählte Bilder, jedes mit Titel, Punktzahl und einem Satz zur Begründung."><figcaption><strong>Deine besten Bilder</strong><span>Jede Auswahl zeigt eine Punktzahl und den Grund. Du kannst jede Entscheidung ändern.</span></figcaption></figure>
-      <div class="shots">
-        <figure><img src="../assets/iphone-library.webp" width="800" height="1658" loading="lazy" decoding="async" alt="Die Bibliothek auf dem iPhone mit einer großen Highlights-Karte und Kacheln für alle Bilder, Favoriten, Unsortiertes und Wiederentdecktes."><figcaption><strong>Alles an seinem Platz</strong><span>Sammlungen, Typen, Kategorien und Tags auf einer Seite.</span></figcaption></figure>
-        <figure><img src="../assets/iphone-details.webp" width="800" height="1658" loading="lazy" decoding="async" alt="Details eines Gemäldes auf dem iPhone: eine Beschreibung von Apple Intelligence, Kategorien, Tags und Farben."><figcaption><strong>Details auf einen Blick</strong><span>Beschreibung, Kategorien, Tags und Farben. Titel, Kategorien und Tags kannst du ändern.</span></figcaption></figure>
-        <figure><img src="../assets/iphone-highlights.webp" width="800" height="1658" loading="lazy" decoding="async" alt="Highlights auf dem iPhone im dunklen Modus: iPhone-Hintergründe mit einem See im Sonnenuntergang und Nordlichtern, jeweils mit Punktzahl und Begründung."><figcaption><strong>Highlights für unterwegs</strong><span>Dieselbe Auswahl auf dem iPhone, mit Hintergrundbildern in der passenden Form.</span></figcaption></figure>
+    <section id="intelligence" class="wrap rule">
+      <h2>Sortiert von Apple Intelligence, auf deinem Gerät <span class="tag">Pro</span></h2>
+      <p class="intro">Gallarium erkennt, was ein Bild zeigt, und schreibt auf, was du sonst selbst getippt hättest. Jeden Vorschlag kannst du ändern.</p>
+      <figure class="wide phone-shot"><img src="../assets/iphone-details.webp" width="800" height="1658" loading="lazy" decoding="async" alt="Details zu einem Gemälde auf dem iPhone: eine Zusammenfassung von Apple Intelligence, Kategorien, Tags und Farben."><figcaption><strong>Alles auf einen Blick</strong><span>Zusammenfassung, Kategorien, Tags und Farben stehen beieinander. Titel, Kategorien und Tags änderst du mit einem Tipp.</span></figcaption></figure>
+      <div class="features">
+        <div><h3>Titel, Zusammenfassung und Tags</h3><p>Jedes Bild bekommt einen lesbaren Titel, einen Satz zum Inhalt und Tags, nach denen du suchen kannst.</p></div>
+        <div><h3>Bis zu drei Kategorien</h3><p>Von Architektur und Essen bis Typografie, UI-Design und archäologischer Fund. Pass die Liste an deine Sammlung an.</p></div>
+        <div><h3>Schlägt neue Kategorien vor</h3><p>Haben mehrere Bilder in „Andere“ einen Ort oder ein Motiv gemeinsam, bietet Gallarium dafür eine neue Kategorie an und verschiebt sie dorthin.</p></div>
+        <div><h3>Erkennt die Art des Bildes</h3><p>Fotos, Screenshots, Illustrationen, Scans und KI-Bilder werden unterschieden, zuerst anhand der Metadaten der Datei.</p></div>
+        <div><h3>Fragt vorher</h3><p>Neue Bilder werden nur analysiert, wenn du zustimmst oder die automatische Analyse einschaltest. Eine unterbrochene Analyse geht beim nächsten Start weiter.</p></div>
+        <div><h3>Tags für Finder und Spotlight</h3><p>Auf dem Mac lassen sich Tags und Kategorien in die Dateien schreiben. So findest du sie auch außerhalb von Gallarium.</p></div>
       </div>
-      <figure class="wide tablet"><img src="../assets/ipad-gallery.webp" width="1200" height="1567" loading="lazy" decoding="async" alt="Gallarium auf dem iPad: die Seitenleiste mit Sammlungen und Typen neben einer Masonry-Galerie mit vier Spalten."><figcaption><strong>Mehr Platz auf dem iPad</strong><span>Mehr Spalten, dieselben haarfeinen Abstände.</span></figcaption></figure>
     </section>
-    <section id="pro" class="wrap split">
-      <div><h2>Ansehen ist kostenlos. Pro sortiert.</h2><p class="intro">Ansehen, Hinzufügen, Suchen und Sammeln ist kostenlos.</p></div>
-      <div><h3>Gallarium Pro ergänzt</h3><ul><li>Titel, Tags und Kategorien von Apple Intelligence</li><li>Smart Rename</li><li>Highlights</li></ul><p class="note">Eine Zahlung für Mac, iPhone und iPad, mit Familienfreigabe und ohne Abo. 7 Tage kostenlos testen; der Test endet von selbst.</p></div>
+    <section id="rename" class="wrap rule">
+      <h2>Smart Rename gibt Dateien lesbare Namen <span class="tag">Pro</span></h2>
+      <p class="intro">Der Dateiname entsteht aus dem, was das Bild zeigt, nach deinem Muster und in deiner Schreibweise.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Beispiele für Dateinamen vorher und nachher"><table><caption>Beispiele für Dateinamen vorher und nachher</caption><thead><tr><th scope="col">Vorher</th><th scope="col">Vorlage</th><th scope="col">Nachher</th></tr></thead><tbody><tr><td><code>IMG_4021.jpg</code></td><td><code>{date} {name} {place}</code></td><td><code>2026-08-03 Hafen Bei Sonnenuntergang Kopenhagen.jpg</code></td></tr><tr><td><code>DSC00518.arw</code></td><td><code>{category}-{name}-{n}</code></td><td><code>natur-flamingo-in-den-wellen-001.arw</code></td></tr><tr><td><code>Screenshot 14.png</code></td><td><code>{type}_{name}</code></td><td><code>screenshot_trainingsplan_der_woche.png</code></td></tr></tbody></table></div>
+      <div class="features">
+        <div><h3>Bau deine eigene Vorlage</h3><p>Kombiniere Name, Datum, Kategorie, Tags, Farbe, Typ, Ort und eine laufende Nummer mit eigenem Text.</p></div>
+        <div><h3>Vier Schreibweisen</h3><p>Natürlich, Große Anfangsbuchstaben, kebab-case oder snake_case.</p></div>
+        <div><h3>Es gibt ein Zurück</h3><p>Gallarium merkt sich den ursprünglichen Dateinamen und kann ihn wiederherstellen. Beim Umbenennen mehrerer Dateien nach Muster siehst du zuerst eine Vorschau.</p></div>
+      </div>
+    </section>
+    <section id="highlights" class="wrap rule">
+      <h2>Highlights zeigt, was sehenswert ist <span class="tag">Pro</span></h2>
+      <p class="intro">Jedes Bild bekommt eine Punktzahl. Die besten stehen oben, mit einem Satz, der sagt, warum.</p>
+      <figure class="wide flip"><img src="../assets/mac-highlights.webp" width="1600" height="977" loading="lazy" decoding="async" alt="Highlights auf dem Mac: sechs ausgewählte Bilder, jedes mit Titel, Punktzahl und einem Satz, der sagt, warum es auffällt."><figcaption><strong>Deine besten Bilder, für dich ausgewählt</strong><span>Zu jedem Bild siehst du die Punktzahl und den Grund, warum es heraussticht.</span></figcaption></figure>
+      <figure class="wide phone-shot"><img src="../assets/iphone-highlights.webp" width="800" height="1658" loading="lazy" decoding="async" alt="Highlights auf dem iPhone im Dunkelmodus: Hintergrundbilder von einem See bei Sonnenuntergang und Nordlichtern, jedes mit Punktzahl und Begründung."><figcaption><strong>Ein neues Hintergrundbild wartet schon</strong><span>Hier erscheinen nur Bilder, die zur Form des iPhone-Bildschirms passen.</span></figcaption></figure>
+      <div class="features">
+        <div><h3>So entsteht die Punktzahl</h3><p>Rund zwei Drittel werden gemessen: Ästhetik, Schärfe, Belichtung, Komposition, Farbe und Auflösung. Ein Drittel ist die emotionale Wirkung, bewertet von Apple Intelligence.</p></div>
+        <div><h3>Sechs Blickwinkel</h3><p>Top-Auswahl, Beste je Kategorie, Fotografien, Bearbeitet sowie Hintergrundbilder für Mac und iPhone.</p></div>
+        <div><h3>Hintergrundbilder, die passen</h3><p>Gallarium wählt Bilder mit passender Form und Größe und mit ruhigen Flächen für Menüleiste, Symbole oder Uhr.</p></div>
+        <div><h3>Du hast das letzte Wort</h3><p>Nimm ein Bild in die Highlights auf oder heraus. Deine Wahl zählt immer, egal wie die Punktzahl ausfällt.</p></div>
+        <div><h3>So streng, wie du willst</h3><p>Leg fest, wie viel der Mediathek zur Top-Auswahl zählt.</p></div>
+        <div><h3>Belege bleiben draußen</h3><p>Dokumente und andere Alltagsaufnahmen kommen nicht als Hintergrundbild infrage, so scharf sie auch sind.</p></div>
+      </div>
+    </section>
+    <section id="find" class="wrap rule">
+      <h2>Wiederfinden oder zufällig entdecken</h2>
+      <p class="intro">Suche, wenn du weißt, was du willst. Stöbere nach Datum, Reise oder Person, wenn nicht.</p>
+      <figure class="wide phone-shot flip"><img src="../assets/iphone-library.webp" width="800" height="1658" loading="lazy" decoding="async" alt="Die Mediathek auf dem iPhone mit einer großen Highlights-Karte und Kacheln für alle Bilder, Favoriten, Unsortiert und Wiederentdecken."><figcaption><strong>Alles an seinem Platz</strong><span>Auf dem iPhone zeigt die Mediathek Sammlungen, Typen, Kategorien und Tags auf einer Seite.</span></figcaption></figure>
+      <div class="features">
+        <div><h3>Alles durchsuchen</h3><p>Titel, Dateinamen, Tags, Kategorien, Zusammenfassungen, Orte, Kamera und Objektiv sowie den erkannten Text in analysierten Bildern.</p></div>
+        <div><h3>Nach Farbe suchen</h3><p>Wähle eine von zwölf Farben und sieh die Bilder, die sie prägt. Mit einem Bildtyp wie Screenshot grenzt du weiter ein.</p></div>
+        <div><h3>Sammlungen</h3><p>Stell Bilder von Hand zusammen oder lass intelligente Sammlungen sich selbst füllen, nach Typ, Kategorie, Tag, Kamera, Datum, Ort und mehr.</p></div>
+        <div><h3>Daten</h3><p>Blättere in der Seitenleiste nach Jahr, Monat und Tag.</p></div>
+        <div><h3>Reisen &amp; Ereignisse</h3><p>Fotos, die zusammengehören, werden zu einer Reise oder einem Ereignis, zum Beispiel mit einer Sommerreise nach Rom als Namen. Du kannst sie umbenennen.</p></div>
+        <div><h3>Personen <span class="tag">Pro</span></h3><p>Gesichter werden auf deinem Gerät gefunden und gruppiert. Gib jemandem einen Namen und sieh alle Bilder der Person. Namen bleiben auf diesem Gerät.</p></div>
+        <div><h3>Duplikate</h3><p>Gleiche und ähnliche Bilder stehen nebeneinander, das beste ist markiert. Der Rest kommt nur in den Papierkorb, wenn du es sagst.</p></div>
+        <div><h3>Unsortiert und Wiederentdecken</h3><p>Unsortiert zeigt, was noch eine Kategorie braucht. Wiederentdecken mischt die Mediathek und holt Vergessenes zurück.</p></div>
+        <div><h3>Die Geschichte zum Foto</h3><p>Kamera, Objektiv, Blende, Belichtungszeit, ISO und Datum. Die Karte zum Aufnahmeort lädt erst, wenn du auf „Karte zeigen“ drückst.</p></div>
+      </div>
+    </section>
+    <section id="editing" class="wrap rule">
+      <h2>Alle Werkzeuge zum Bearbeiten <span class="tag">Pro</span></h2>
+      <p class="intro">Bearbeite ein Bild direkt neben der Galerie, mit Live-Histogramm und Reglern, die man aus der Fotografie kennt.</p>
+      <figure class="wide tablet"><img src="../assets/duo-edit-de.webp" width="1000" height="1395" loading="lazy" decoding="async" alt="Gallarium auf einem aufgeklappten iPhone Duo: oben die Galerie, darunter das Foto eines Flamingos, daneben Histogramm und Werkzeuge."><figcaption><strong>Bearbeiten beim Stöbern</strong><span>Histogramm und Werkzeuge bleiben neben deinen Bildern, hier auf dem iPhone Duo.</span></figcaption></figure>
+      <div class="features">
+        <div><h3>Automatisch anpassen</h3><p>Ein Tipp misst das Bild und stellt Licht und Farbe ein. Wo verfügbar, verfeinert Apple Intelligence das Ergebnis auf deinem Gerät.</p></div>
+        <div><h3>Licht und Farbe</h3><p>Weißabgleich, Belichtung, Kontrast, Lichter, Tiefen, Weiß, Schwarz, Dynamik, Sättigung und eine Gradationskurve.</p></div>
+        <div><h3>Farbmischer und Color Grading</h3><p>Farbton, Sättigung und Luminanz für acht Farben, dazu eigene Tönungen für Tiefen, Mitteltöne und Lichter.</p></div>
+        <div><h3>Details und Effekte</h3><p>Struktur, Klarheit, Dunst entfernen, Schärfen, Rauschreduzierung, Vignette und Körnung.</p></div>
+        <div><h3>Zuschneiden und ausrichten</h3><p>Richte um bis zu 45 Grad aus, drehe, spiegle und schneide auf 1:1, 4:5, 3:2 oder 16:9 zu.</p></div>
+        <div><h3>Retuschieren</h3><p>Fahr mit dem Pinsel über Staub oder ein störendes Detail. Gallarium füllt die Stelle mit passender Struktur aus der Umgebung.</p></div>
+        <div><h3>RAW-Entwicklung</h3><p>RAW-Dateien werden aus den Sensordaten entwickelt, mit Weißabgleich in Kelvin, Lichterrettung und Objektivkorrekturen, sofern die Kamera unterstützt wird.</p></div>
+        <div><h3>Vorgaben und LUTs</h3><p>Beginne mit zwölf mitgelieferten Vorgaben oder sichere eigene. Importiere .cube-LUTs, bestimme ihre Stärke und sichere deine Bearbeitung als LUT für andere Apps.</p></div>
+        <div><h3>Nichts geht aus Versehen verloren</h3><p>Ungesicherte Bearbeitungen bleiben erhalten, wenn du das Bild wechselst. „Sichern“ schreibt in die Datei, „Kopie sichern“ lässt das Original unverändert.</p></div>
+      </div>
+    </section>
+    <section id="new" class="wrap rule">
+      <h2>Neu und in Arbeit</h2>
+      <p class="intro">Gallarium entwickelt sich schnell weiter. Das kommt nach Version 1.0.</p>
+      <h3 class="group">Fotos auswählen: deine besten RAW-Aufnahmen <span class="tag soft">Kommt als Nächstes</span></h3>
+      <p class="intro">Komm vom Spiel oder von der Hochzeit nach Hause, öffne den Ordner oder die Speicherkarte und such sofort deine Favoriten aus, auf Mac, iPad und iPhone. Es wird nichts importiert, und deine Originale ändern sich nie.</p>
+      <div class="features">
+        <div><h3>Kein Warten auf RAW-Dateien</h3><p>Gallarium zeigt die Vorschau, die deine Kamera schon in jeder Datei gespeichert hat. So ist das nächste Foto da, wenn du es sehen willst.</p></div>
+        <div><h3>Serien bleiben zusammen</h3><p>Schnell hintereinander aufgenommene Bilder werden gruppiert, und eine Krone markiert das schärfste davon.</p></div>
+        <div><h3>Geschlossene Augen markiert</h3><p>Aufnahmen mit geschlossenen Augen sind gekennzeichnet, und eine Taste zoomt auf das Gesicht. Die Wahl triffst du.</p></div>
+        <div><h3>Zwei Fotos vergleichen</h3><p>Stell ähnliche Aufnahmen nebeneinander, tausche sie und behalte die bessere.</p></div>
+        <div><h3>Auswahl, Sterne und Farbmarkierungen</h3><p>Wähle aus, lehne ab, bewerte und markiere nebenbei. Danach filterst du nach deiner Auswahl. Jeder Schritt lässt sich widerrufen.</p></div>
+        <div><h3>Weitermachen, wo du warst</h3><p>Öffne den Ordner wieder, und deine Stelle und deine Auswahl sind noch da. Sie werden auf deinem Gerät gesichert.</p></div>
+      </div>
+      <dl class="keys">
+        <div><dt><kbd>⌥</kbd><kbd>⌘</kbd><kbd>P</kbd></dt><dd>„Fotos auswählen“ öffnen</dd></div>
+        <div><dt><kbd>P</kbd></dt><dd>Auswählen</dd></div>
+        <div><dt><kbd>X</kbd></dt><dd>Ablehnen</dd></div>
+        <div><dt><kbd>1–5</kbd></dt><dd>Sterne</dd></div>
+        <div><dt><kbd>6–9</kbd></dt><dd>Farbmarkierung</dd></div>
+        <div><dt><kbd>K</kbd></dt><dd>Behalten, Rest der Serie ablehnen</dd></div>
+        <div><dt><kbd>V</kbd></dt><dd>Auf das Gesicht zoomen</dd></div>
+        <div><dt><kbd>C</kbd></dt><dd>Vergleichen</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>Alle Kurzbefehle zeigen</dd></div>
+      </dl>
+      <h3 class="group">Besseres Sortieren <span class="tag soft">Im Test</span></h3>
+      <p class="intro">Gerade im internen Test und noch nicht in der öffentlichen TestFlight-Version.</p>
+      <div class="features">
+        <div><h3>Mehr Kategorien für Menschen</h3><p>Frau und Mann ergänzen die Standardkategorien, und Bilder für Erwachsene bekommen eine eigene Kategorie. Was du nicht brauchst, entfernst du.</p></div>
+        <div><h3>Keine wiederholten Fragen</h3><p>Bilder, die Apple Intelligence nicht beschreiben möchte, werden nicht immer wieder zur Analyse angeboten.</p></div>
+        <div><h3>Macht dort weiter, wo es aufgehört hat</h3><p>Verlässt du die App während einer Analyse, werden die unterbrochenen Bilder erneut analysiert.</p></div>
+      </div>
+    </section>
+    <section id="files" class="wrap rule">
+      <h2>Deine Dateien bleiben deine</h2>
+      <p class="intro">Gallarium arbeitet mit den Ordnern, die du schon hast. Und alles kommt genauso leicht wieder heraus.</p>
+      <div class="features">
+        <div><h3>Von überall hinzufügen</h3><p>Per Drag &amp; Drop, aus der Zwischenablage, aus Fotos, aus Dateien oder über das Dienste-Menü im Finder.</p></div>
+        <div><h3>Kopieren oder liegen lassen</h3><p>Bilder werden in einen Mediathekordner deiner Wahl kopiert oder bleiben, wo sie sind, auch in iCloud Drive und anderen Cloud-Ordnern.</p></div>
+        <div><h3>Ordner, die aktuell bleiben</h3><p>Hinzugefügte Ordner behalten ihre Unterordner. Neue Dateien erscheinen von selbst, umbenannte behalten Titel und Tags.</p></div>
+        <div><h3>Export <span class="tag">Pro</span></h3><p>Sichere Kopien als JPEG, HEIC oder PNG in der passenden Größe, sortiert in Ordner nach Kategorie, Jahr, Monat oder Kamera. Originale ändern sich nicht.</p></div>
+        <div><h3>iCloud-Synchronisierung <span class="tag">Pro</span></h3><p>Auf Wunsch bleiben Titel, Tags, Sammlungen und kopierte Bilder auf Mac, iPhone und iPad gleich, über deine private iCloud.</p></div>
+        <div><h3>Kurzbefehle</h3><p>Aktionen fügen Bilder hinzu, analysieren sie oder schlagen einen Dateinamen vor. So passt Gallarium in deine eigenen Abläufe. Die letzten beiden brauchen Pro.</p></div>
+      </div>
+    </section>
+    <section id="devices" class="wrap rule">
+      <h2>Auf jedem Bildschirm zu Hause</h2>
+      <p class="intro">Eine App für Mac, iPhone und iPad, für jedes Gerät eigens gestaltet. Einige Bilder auf dieser Seite zeigen die englische Version.</p>
+      <figure class="wide tablet"><img src="../assets/ipad-gallery.webp" width="1200" height="1567" loading="lazy" decoding="async" alt="Gallarium auf dem iPad: die Seitenleiste mit Sammlungen und Typen neben einer Masonry-Galerie mit vier Spalten."><figcaption><strong>Viel Platz auf dem iPad</strong><span>Dieselbe Seitenleiste und Galerie wie auf dem Mac, gemacht für Touch.</span></figcaption></figure>
+      <div class="shots two">
+        <figure><img src="../assets/duo-gallery-de.webp" width="1000" height="1395" loading="lazy" decoding="async" alt="Gallarium auf einem aufgeklappten iPhone Duo mit einer dreispaltigen Galerie aus Landschaften, Nordlichtern und Illustrationen."><figcaption><strong>Aufklappen für eine größere Galerie</strong><span>iPhone Duo, inneres Display</span></figcaption></figure>
+        <figure><img src="../assets/duo-info.webp" width="1000" height="1395" loading="lazy" decoding="async" alt="Gallarium auf einem aufgeklappten iPhone Duo: oben die Galerie, darunter Nordlichter mit Titel, Zusammenfassung, Kategorie und Tags."><figcaption><strong>Stöbern und genau hinsehen</strong><span>Die Galerie auf der einen Hälfte, das Bild auf der anderen</span></figcaption></figure>
+      </div>
+      <div class="features">
+        <div><h3>Mac</h3><p>Menüs, Tastaturkurzbefehle, Drag &amp; Drop, Finder-Tags und ein randloser Viewer.</p></div>
+        <div><h3>iPhone und iPad</h3><p>Ändere die Spalten mit zwei Fingern, wische zwischen Bildern, wähle mehrere aus und teile sie.</p></div>
+        <div><h3>Variationen</h3><p>Auf Geräten mit Image Playground erstellst du neue Variationen eines Bildes und behältst sie in deiner Mediathek.</p></div>
+      </div>
+    </section>
+    <section id="shortcuts" class="wrap rule">
+      <h2>Die Hände bleiben auf der Tastatur</h2>
+      <p class="intro">Die wichtigsten Kurzbefehle für den Mac. Die übrigen stehen in den Menüs.</p>
+      <dl class="keys">
+        <div><dt><kbd>Leertaste</kbd></dt><dd>Viewer öffnen</dd></div>
+        <div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>Voriges oder nächstes Bild</dd></div>
+        <div><dt><kbd>⌘</kbd><kbd>F</kbd></dt><dd>Suchen</dd></div>
+        <div><dt><kbd>⌘</kbd><kbd>L</kbd></dt><dd>Favorit</dd></div>
+        <div><dt><kbd>⌘</kbd><kbd>E</kbd></dt><dd>Exportieren</dd></div>
+        <div><dt><kbd>⌥</kbd><kbd>⌘</kbd><kbd>A</kbd></dt><dd>Analysieren</dd></div>
+        <div><dt><kbd>⌥</kbd><kbd>⌘</kbd><kbd>R</kbd></dt><dd>Smart Rename</dd></div>
+        <div><dt><kbd>⌥</kbd><kbd>⌘</kbd><kbd>E</kbd></dt><dd>Anpassen</dd></div>
+        <div><dt><kbd>⌥</kbd><kbd>⌘</kbd><kbd>I</kbd></dt><dd>Informationen</dd></div>
+        <div><dt><kbd>⌘</kbd><kbd>O</kbd></dt><dd>Bilder importieren</dd></div>
+        <div><dt><kbd>⇧</kbd><kbd>⌘</kbd><kbd>O</kbd></dt><dd>Ordner hinzufügen</dd></div>
+        <div><dt><kbd>⌥</kbd><kbd>⌘</kbd><kbd>N</kbd></dt><dd>Neue intelligente Sammlung</dd></div>
+      </dl>
     </section>
     <section id="privacy" class="wrap split">
       <div><h2>Privat von Anfang an</h2><p class="intro">Kein Konto, keine Werbung, kein Tracking, keine Nutzungsanalyse.</p></div>
-      <div><ul><li>Die Analyse läuft auf deinem Gerät</li><li>Gallarium lädt deine Bilder dafür nicht hoch</li><li>Der Entwickler erhält keine deiner Daten</li></ul><p><a class="textlink" href="privacy.html">Datenschutzerklärung lesen</a></p></div>
+      <div><ul><li>Bilder werden auf deinem Gerät analysiert und dafür nicht hochgeladen</li><li>Gesichter und Namen werden nie hochgeladen oder synchronisiert</li><li>Die iCloud-Synchronisierung ist aus, bis du sie einschaltest, und nutzt deine private iCloud</li><li>Um Reisen zu benennen, sendet Gallarium deren Orte an Apple Karten. Das kannst du ausschalten</li><li>Der Entwickler erhält keine deiner Daten</li></ul><p><a class="textlink" href="privacy.html">Datenschutzerklärung lesen</a></p></div>
+    </section>
+    <section id="pro" class="wrap rule">
+      <h2>Ansehen ist kostenlos. Pro sortiert, bearbeitet und synchronisiert.</h2>
+      <p class="intro">Eine Zahlung gilt für Mac, iPhone und iPad. Es gibt kein Abo.</p>
+      <div class="plans">
+        <div class="plan"><h3>Gallarium</h3><p class="cost">Kostenlos</p><ul><li>Alle vier Galerie-Layouts und der Viewer</li><li>Die eigene Mediathek und ein hinzugefügter Ordner</li><li>Suche nach Text, Farbe und Typ</li><li>Sammlungen und intelligente Sammlungen</li><li>Daten, Reisen &amp; Ereignisse und Fotoinformationen</li><li>Duplikate und Umbenennen nach Muster</li></ul></div>
+        <div class="plan best"><h3>Gallarium Pro</h3><p class="cost">9,99 €, einmalige Zahlung</p><ul><li>Titel, Tags und Kategorien von Apple Intelligence</li><li>Smart Rename</li><li>Highlights und Hintergrundbilder</li><li>Personen</li><li>Alle Werkzeuge zum Bearbeiten, Vorgaben, LUTs und RAW</li><li>Export mit Formaten, Größen und Ordnern</li><li>iCloud-Synchronisierung</li><li>Beliebig viele Ordner</li><li>Familienfreigabe</li></ul></div>
+      </div>
+      <p class="note">Der Preis gilt für Deutschland und kann in anderen Ländern abweichen. Teste alles in Pro 7 Tage kostenlos. Der Test endet von selbst und kostet nichts. Deine Bilder, Ordner und gesicherten Bearbeitungen bleiben, wenn Pro oder der Test endet.</p>
+    </section>
+    <section id="faq" class="wrap prose rule">
+      <h2>Fragen und Antworten</h2>
+      <details><summary>Ist Gallarium ein Abo?</summary><p>Nein. Gallarium Pro ist eine einmalige Zahlung von 9,99 € für Mac, iPhone und iPad und lässt sich mit der Familie teilen. Die kostenlose Version ist zeitlich unbegrenzt.</p></details>
+      <details><summary>Verschiebt oder ändert Gallarium meine Dateien?</summary><p>Nur, wenn du es möchtest. Dateien in hinzugefügten Ordnern bleiben an ihrem Ort. Umbenennen, Tags schreiben und das Sichern einer Bearbeitung ändern die Datei. „Kopie sichern“ und der Export lassen das Original unverändert.</p></details>
+      <details><summary>Werden meine Bilder hochgeladen?</summary><p>Nicht für die Analyse. Wenn du die iCloud-Synchronisierung einschaltest, liegen kopierte Bilder in deiner privaten iCloud. Mehr dazu in der <a href="privacy.html">Datenschutzerklärung</a>.</p></details>
+      <details><summary>Brauche ich Apple Intelligence?</summary><p>Nicht für Galerie, Suche, Sammlungen oder Bearbeitung. Ausführliche Titel, Zusammenfassungen und Kategorien brauchen ein Gerät, das Apple Intelligence unterstützt und auf dem es eingeschaltet ist. Andere Geräte nutzen eine einfachere Bilderkennung auf dem Gerät.</p></details>
+      <details><summary>Was, wenn ein Vorschlag falsch ist?</summary><p>Ändere ihn. Titel, Tags, Kategorien und den Bildtyp kannst du bearbeiten. Du kannst auch die Kategorien zurücksetzen und ein Bild erneut analysieren.</p></details>
+      <details><summary>Welche Bildformate gehen?</summary><p>Die Formate, die dein System öffnen kann, etwa JPEG, HEIC, PNG, TIFF, GIF und WebP, sowie RAW-Dateien wie ARW, CR3, DNG, NEF, ORF und RAF. SVG-Dateien werden nicht unterstützt.</p></details>
+      <details><summary>Geht es mit Google Drive oder iCloud Drive?</summary><p>Ja. Füge den Ordner wie jeden anderen hinzu. Dateien, die nur online liegen, werden bei Bedarf geladen.</p></details>
+      <details><summary>Was brauche ich dafür?</summary><p>macOS 26, iOS 26 oder iPadOS 26 oder neuer. Die App gibt es auf Deutsch und Englisch.</p></details>
     </section>
     <section id="support" class="support">
       <div class="wrap">
