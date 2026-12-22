@@ -88,7 +88,6 @@ ul{padding-left:1.2em;display:grid;gap:10px}li::marker{color:var(--accent)}
 .group{font-size:1.6rem;margin-top:52px}.group+.intro{margin-top:10px}
 .phone-shot,.phone-shot.flip{grid-template-columns:1fr 1fr}
 .phone-shot img{width:min(100%,280px);margin-inline:auto}
-.shots.two{grid-template-columns:1fr 1fr}.shots.two img{width:min(100%,440px)}
 .scroll{overflow-x:auto;margin-top:40px;border:1px solid var(--line);border-radius:16px}
 table{width:100%;border-collapse:collapse;text-align:left}
 caption{padding:16px 20px;text-align:left;color:var(--muted);font-size:.92rem}
@@ -123,7 +122,7 @@ footer{border-top:1px solid var(--line)}
 }
 @media(max-width:600px){
  .bar nav{gap:10px}.bar nav a{font-size:.8rem}
- .features,.shots,.shots.two,.steps,.keys,.phone-shot,.phone-shot.flip,.wide.tablet{grid-template-columns:1fr}
+ .features,.shots,.steps,.keys,.phone-shot,.phone-shot.flip,.wide.tablet{grid-template-columns:1fr}
  .phone-shot.flip>img,.wide.tablet.flip>img{order:0}.wide.tablet img{margin-inline:auto}
  .scroll thead{position:absolute;clip-path:inset(50%)}
  .scroll tr{display:block;padding:12px 20px;border-top:1px solid var(--line)}.scroll thead tr{border:0}
