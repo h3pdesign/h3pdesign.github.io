@@ -41,7 +41,7 @@
           <p class="kicker">Bildbibliothek für Mac, iPhone und iPad</p>
           <h1>Sieh deine Bilder, nicht ihre Dateinamen.</h1>
           <p class="lede">Gallarium füllt das Fenster mit deinen Fotos, Screenshots, Illustrationen und Vorlagen, nur mit haarfeinen Abständen dazwischen. Apple Intelligence kann sie benennen und sortieren, direkt auf deinem Gerät.</p>
-          <p class="note"><a href="#new"><strong>Bald in Version 1.1.1: Masken, freies Zuschneiden, Tilt-Shift und Sterne</strong></a></p>
+          <p class="note"><a href="#new"><strong>Bald in Version 1.2: mehr Platz zum Bearbeiten, Sterne für Lightroom, Vorschauen auf allen Geräten</strong></a></p>
           <!-- When the Mac version is in the App Store: remove the TestFlight button and the Mac sentence in the note below. -->
           <div class="actions"><a class="button primary" href="https://apps.apple.com/de/app/gallarium-image-masonry/id6849888587" target="_blank" rel="noopener noreferrer">Im App Store laden<span class="sr"> (öffnet in neuem Tab)</span></a><a class="button soon" href="https://testflight.apple.com/join/Hw9WbMkM" target="_blank" rel="noopener noreferrer">Mac-Beta auf TestFlight<span class="sr"> (öffnet in neuem Tab)</span></a><a class="button coffee" href="https://buymeacoffee.com/h3pdesign" target="_blank" rel="noopener noreferrer" aria-label="Spendier mir einen Kaffee (öffnet in neuem Tab)"><svg class="cup" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V9Zm12 1.5h1a2.3 2.3 0 0 1 0 4.6h-1.1M8.5 3v2.5M12 3v2.5"/></svg><span>Spendier mir einen Kaffee</span></a></div>
           <p class="note">Im App Store für iPhone und iPad. Die Mac-Version prüft Apple noch, bis dahin gibt es sie auf TestFlight. Für macOS 26, iOS 26 und iPadOS 26 oder neuer. Auf Deutsch und Englisch.</p>
@@ -129,6 +129,8 @@
         <div><h3>Duplikate</h3><p>Gleiche und ähnliche Bilder stehen nebeneinander, das beste ist markiert. Der Rest kommt nur in den Papierkorb, wenn du es sagst.</p></div>
         <div><h3>Unsortiert und Wiederentdecken</h3><p>Unsortiert zeigt, was noch eine Kategorie braucht. Wiederentdecken mischt die Mediathek und holt Vergessenes zurück.</p></div>
         <div><h3>Die Geschichte zum Foto</h3><p>Kamera, Objektiv, Blende, Belichtungszeit, ISO und Datum. Die Karte zum Aufnahmeort lädt erst, wenn du auf „Karte zeigen“ drückst.</p></div>
+        <div><h3>Bewertungen mit Sternen</h3><p>Gib einem Bild einen bis fünf Sterne, auf der Tastatur mit 1 bis 5. Auch intelligente Sammlungen können die Bewertung nutzen.</p></div>
+        <div><h3>Filter</h3><p>Zeige nur bestimmte Dateitypen, Bewertungen, Formen oder Größen in Pixeln.</p></div>
       </div>
     </section>
     <section id="editing" class="wrap rule">
@@ -140,11 +142,25 @@
         <div><h3>Licht und Farbe</h3><p>Weißabgleich, Belichtung, Kontrast, Lichter, Tiefen, Weiß, Schwarz, Dynamik, Sättigung und eine Gradationskurve.</p></div>
         <div><h3>Farbmischer und Color Grading</h3><p>Farbton, Sättigung und Luminanz für acht Farben, dazu eigene Tönungen für Tiefen, Mitteltöne und Lichter.</p></div>
         <div><h3>Details und Effekte</h3><p>Struktur, Klarheit, Dunst entfernen, Schärfen, Rauschreduzierung, Vignette und Körnung.</p></div>
-        <div><h3>Zuschneiden und ausrichten</h3><p>Richte um bis zu 45 Grad aus, drehe, spiegle und schneide auf 1:1, 4:5, 3:2 oder 16:9 zu.</p></div>
+        <div><h3>Zuschneiden und ausrichten</h3><p>Ziehe einen Rahmen in jede Form oder wähle 1:1, 4:5, 3:2 oder 16:9. Daneben richtest du um bis zu 45 Grad aus, drehst und spiegelst.</p></div>
         <div><h3>Retuschieren</h3><p>Fahr mit dem Pinsel über Staub oder ein störendes Detail. Gallarium füllt die Stelle mit passender Struktur aus der Umgebung.</p></div>
         <div><h3>RAW-Entwicklung</h3><p>RAW-Dateien werden aus den Sensordaten entwickelt, mit Weißabgleich in Kelvin, Lichterrettung und Objektivkorrekturen, sofern die Kamera unterstützt wird.</p></div>
         <div><h3>Vorgaben und LUTs</h3><p>Beginne mit zwölf mitgelieferten Vorgaben oder sichere eigene. Importiere .cube-LUTs, bestimme ihre Stärke und sichere deine Bearbeitung als LUT für andere Apps.</p></div>
         <div><h3>Nichts geht aus Versehen verloren</h3><p>Ungesicherte Bearbeitungen bleiben erhalten, wenn du das Bild wechselst. „Sichern“ schreibt in die Datei, „Kopie sichern“ lässt das Original unverändert.</p></div>
+      </div>
+      <h3 class="group">Bearbeiten, auch nur einen Teil des Bildes <span class="tag">Pro</span></h3>
+      <figure class="wide phone-shot flip"><img src="../assets/iphone-crop-de.webp" width="800" height="1649" loading="lazy" decoding="async" alt="Freies Zuschneiden auf dem iPhone: ein Rahmen über einem Foto mit Griffen an Ecken und Seiten."><figcaption><strong>Von Hand zuschneiden</strong><span>Ziehe an den Ecken, den Seiten oder am ganzen Rahmen, bis es passt.</span></figcaption></figure>
+      <div class="features">
+        <div><h3>Masken</h3><p>Begrenze jede Anpassung auf einen Kreis, eine Seite einer Linie, eine gemalte Fläche oder das Hauptmotiv.</p></div>
+        <div><h3>Tilt-Shift</h3><p>Zeichne alles um einen Kreis oder eine Linie in jedem Winkel weich. Unschärfe, scharfen Bereich und Übergang bestimmst du.</p></div>
+        <div><h3>Widerrufen und wiederholen</h3><p>Geh Schritt für Schritt durch deine Bearbeitungen, auch mit ⌘Z und ⇧⌘Z.</p></div>
+        <div><h3>Alle Werkzeuge beim Vergrößern</h3><p>Alle Regler, Vorgaben und LUTs stehen neben dem vergrößerten Bild, auf dem iPhone darunter.</p></div>
+        <div><h3>Große Objekte, sauberer entfernt</h3><p>Der Reparaturpinsel füllt große Flächen mit dem, was daneben liegt. So passen Horizonte und Häuser besser.</p></div>
+      </div>
+      <h3 class="group">Viele Bilder auf einmal <span class="tag">Pro</span></h3>
+      <div class="features">
+        <div><h3>Vorgaben, LUTs und Automatik</h3><p>Wähle mehrere Bilder aus und gib ihnen denselben Look, oder lass jedes einzeln messen und anpassen.</p></div>
+        <div><h3>Bearbeitungen kopieren und einsetzen</h3><p>Übernimm die Bearbeitungen eines Bildes für eines oder viele andere. Zuschnitt und Retusche bleiben beim Original.</p></div>
       </div>
       <h3 class="group">Neue Looks und saubereres Schärfen</h3>
       <figure class="wide"><img src="../assets/luts-de.webp" width="1600" height="1432" loading="lazy" decoding="async" alt="Ein Foto einer Bisonherde in zwölf Looks, von „Natürlicher Kontrast“ und „Weicher Film“ bis „Sepia“ und „Noir“."><figcaption><strong>Zwölf Looks, schon eingebaut</strong><span>Jeder ist ein LUT, der für Gallarium gemacht wurde. Such dir einen aus und bestimme, wie stark er wirkt.</span></figcaption></figure>
@@ -154,7 +170,7 @@
         <div><h3>Halten zum Vergleichen</h3><p>Halte die Taste unten links im großen Bild oder O auf der Tastatur gedrückt, um das Original zu sehen. Lass los, und deine Bearbeitung ist wieder da.</p></div>
         <div><h3>Ganze Objekte entfernen</h3><p>Unter macOS 27, iOS 27 und iPadOS 27 übermalst du etwa die Hälfte eines Objekts, und Gallarium findet den Rest. Unter Version 26 wird die übermalte Fläche entfernt.</p></div>
       </div>
-      <p class="note">Das Foto in diesem Bild: Grand Canyon Conservancy, gemeinfrei.</p>
+      <p class="note">Das Bisonfoto: Grand Canyon Conservancy, gemeinfrei. Das Foto im Bild zum Zuschneiden ist gemeinfrei oder CC0, von Wikimedia Commons.</p>
     </section>
     <section id="pick" class="wrap rule">
       <h2>Fotos auswählen: deine besten RAW-Aufnahmen <span class="tag">Pro</span></h2>
@@ -184,41 +200,36 @@
       <p class="note">Fotos in diesen Screenshots: Grand Canyon Conservancy, gemeinfrei.</p>
     </section>
     <section id="new" class="wrap rule">
-      <h2>Bald in Version 1.1.1</h2>
-      <p class="intro">Das nächste Update macht das Bearbeiten genauer und die iPhone-App schneller bedienbar. Es wartet auf die Prüfung durch Apple und ist noch nicht im App Store. Auf iPhone und iPad kannst du es schon <a class="textlink" href="https://testflight.apple.com/join/Hw9WbMkM">mit TestFlight testen</a>. Der Mac folgt.</p>
-      <h3 class="group">Bearbeiten, auch nur einen Teil des Bildes <span class="tag">Pro</span> <span class="tag soft">Auf TestFlight</span></h3>
-      <figure class="wide phone-shot flip"><img src="../assets/iphone-crop-de.webp" width="800" height="1649" loading="lazy" decoding="async" alt="Freies Zuschneiden auf dem iPhone: ein Rahmen über einem Foto mit Griffen an Ecken und Seiten."><figcaption><strong>Von Hand zuschneiden</strong><span>Ziehe an den Ecken, den Seiten oder am ganzen Rahmen, bis es passt.</span></figcaption></figure>
+      <h2>Bald in Version 1.2</h2>
+      <p class="intro">Das nächste Update gibt deinen Bildern beim Bearbeiten mehr Platz, reicht deine Sterne an andere Foto-Apps weiter und zeigt deine ganze Mediathek auf jedem Gerät. Es ist noch nicht im App Store. Neue Versionen kannst du vorab <a class="textlink" href="https://testflight.apple.com/join/Hw9WbMkM">mit TestFlight testen</a>, sobald Apple die Testversion freigegeben hat.</p>
+      <h3 class="group">Mehr Platz zum Bearbeiten <span class="tag">Pro</span></h3>
       <div class="features">
-        <div><h3>Masken</h3><p>Begrenze jede Anpassung auf einen Kreis, eine Seite einer Linie, eine gemalte Fläche oder das Hauptmotiv.</p></div>
-        <div><h3>Frei zuschneiden</h3><p>Wähle mit dem Rahmen jede Form und begradige, drehe oder spiegle daneben.</p></div>
-        <div><h3>Tilt-Shift</h3><p>Zeichne alles um einen Kreis oder eine Linie in jedem Winkel weich. Unschärfe, scharfen Bereich und Übergang bestimmst du.</p></div>
-        <div><h3>Widerrufen und wiederholen</h3><p>Geh Schritt für Schritt durch deine Bearbeitungen, auch mit ⌘Z und ⇧⌘Z.</p></div>
-        <div><h3>Alles in „Zoomen &amp; Retuschieren“</h3><p>Alle Regler, Vorgaben und LUTs stehen jetzt neben dem vergrößerten Bild, auf dem iPhone darunter.</p></div>
-        <div><h3>Große Objekte, sauberer entfernt</h3><p>Der Reparaturpinsel füllt große Flächen mit dem, was daneben liegt. So passen Horizonte und Häuser besser.</p></div>
+        <div><h3>Längere Regler, weniger Scrollen</h3><p>Das Bearbeiten ist auf Mac, iPhone und iPad neu angeordnet. Die Regler für die Tonwerte sind länger und beginnen weiter oben, direkt unter dem Histogramm.</p></div>
+        <div><h3>Neben dem großen Bild bearbeiten</h3><p>Auf dem iPad öffnet sich „Anpassen“ neben dem großen Bild und nicht mehr in einem eigenen Fenster.</p></div>
+        <div><h3>Auch im Querformat</h3><p>Hältst du das iPad quer, stehen die Regler in zwei Spalten. So siehst du mehr davon auf einmal.</p></div>
+        <div><h3>Vergrößern beim Anpassen</h3><p>Vergrößere das Bild im Fenster „Anpassen“ und ändere dabei weiter Licht und Farbe.</p></div>
       </div>
-      <h3 class="group">Viele Bilder auf einmal <span class="tag">Pro</span> <span class="tag soft">Auf TestFlight</span></h3>
+      <h3 class="group">Sterne für Lightroom und Capture One</h3>
       <div class="features">
-        <div><h3>Vorgaben, LUTs und Automatik</h3><p>Wähle mehrere Bilder aus und gib ihnen denselben Look, oder lass jedes einzeln messen und anpassen.</p></div>
-        <div><h3>Bearbeitungen kopieren und einsetzen</h3><p>Übernimm die Bearbeitungen eines Bildes für eines oder viele andere. Zuschnitt und Retusche bleiben beim Original.</p></div>
-        <div><h3>TIFF und AVIF</h3><p>Der Export kennt jetzt zwei Formate mehr als JPEG, HEIC und PNG.</p></div>
+        <div><h3>Nimm deine Sterne mit</h3><p>Sichere deine Bewertungen als XMP-Dateien neben den Fotos, in dem Format, das Lightroom und Capture One lesen. Die Fotos selbst ändern sich nicht.</p></div>
+        <div><h3>Auch Auswahl und Farben <span class="tag">Pro</span></h3><p>„Fotos auswählen“ sichert Auswahl, Sterne und Farbmarkierungen auf dieselbe Weise. Was Lightroom schon in eine XMP-Datei geschrieben hat, bleibt darin.</p></div>
+        <div><h3>In Kopien schon enthalten <span class="tag">Pro</span></h3><p>Exportierte Kopien können die Sterne enthalten. Das hilft bei JPEGs, denn Lightroom liest XMP-Dateien nur neben RAW-Fotos. Auch „Fotos auswählen“ exportiert jetzt die ausgewählten Fotos.</p></div>
       </div>
-      <h3 class="group">Sterne, Filter und Ordner <span class="tag soft">Auf TestFlight</span></h3>
+      <h3 class="group">Deine ganze Mediathek auf jedem Gerät</h3>
       <div class="features">
-        <div><h3>Bewertungen mit Sternen</h3><p>Gib einem Bild einen bis fünf Sterne, auf der Tastatur mit 1 bis 5. Auch intelligente Sammlungen können die Bewertung nutzen.</p></div>
-        <div><h3>Ordner ausblenden</h3><p>Halte einen Ordner aus „Alle Bilder“ heraus. Das gilt je Gerät.</p></div>
-        <div><h3>In keinem Ordner</h3><p>Sieh, welche Bilder in keinem deiner hinzugefügten Ordner liegen.</p></div>
-        <div><h3>Zeichen für Cloud und Server</h3><p>Eine blaue Wolke markiert Bilder, die in einem Cloud- oder Serverordner liegen.</p></div>
-        <div><h3>Flüssig mit entfernten Ordnern</h3><p>Beim Scrollen werden keine Originale mehr geladen, sondern erst, wenn du ein Bild öffnest.</p></div>
+        <div><h3>Vorschauen auf allen Geräten <span class="tag">Pro</span></h3><p>Mit iCloud-Sync erscheinen Bilder aus Ordnern eines Geräts auf den anderen als kleine Vorschau. Tausend davon belegen etwa 30 MB, und du kannst sie ausschalten.</p></div>
+        <div><h3>Dateien bleiben, wo sie sind</h3><p>Importierte Bilder bleiben von Haus aus an ihrem Ort. Möchtest du lieber Kopien, wählst du das in den Einstellungen.</p></div>
+        <div><h3>Leicht zu finden in iCloud Drive</h3><p>Mit iCloud-Sync liegen kopierte Bilder in einem Ordner „Gallarium“, den du in iCloud Drive öffnen kannst.</p></div>
       </div>
-      <h3 class="group">Schneller auf dem iPhone <span class="tag soft">Auf TestFlight</span></h3>
-      <figure class="wide phone-shot"><img src="../assets/iphone-folders-de.webp" width="800" height="1649" loading="lazy" decoding="async" alt="Die Ordnerleiste auf dem iPhone: Ordner mit Vorschauen ihrer Bilder über der Galerie."><figcaption><strong>Ordner mit einem Wisch</strong><span>Streiche vom linken Rand nach innen, und du siehst deine Ordner mit Vorschauen.</span></figcaption></figure>
-      <figure class="wide phone-shot flip"><img src="../assets/iphone-sheet-de.webp" width="800" height="1649" loading="lazy" decoding="async" alt="Ein großes Bild auf dem iPhone, darunter seine Infos und Bearbeitungen auf einer Glasfläche."><figcaption><strong>Details unter dem Bild</strong><span>Infos und Bearbeitungen kommen von unten, und du kannst das Bild darüber weiter vergrößern.</span></figcaption></figure>
+      <h3 class="group">Kleine Dinge, die auffallen</h3>
       <div class="features">
-        <div><h3>Infos und Bearbeitungen von rechts</h3><p>Streiche vom rechten Rand nach innen und geh mit den kleinen Vorschauen, den Pfeilen oder einem Wisch durch deine Bilder.</p></div>
-        <div><h3>Auch im Querformat</h3><p>Dreh das iPhone, und das Bild steht neben Infos und Bearbeitungen. Die Mediathek nutzt die ganze Breite.</p></div>
-        <div><h3>In den Details vergrößern</h3><p>Ziehe das Bild direkt unter „Info“ oder „Bearbeiten“ auf oder tippe doppelt, auf iPhone und iPad.</p></div>
+        <div><h3>Titel auf Deutsch <span class="tag">Pro</span></h3><p>Läuft die App auf Deutsch, sind auch neue Titel, Beschreibungen und Begründungen der Bewertung auf Deutsch.</p></div>
+        <div><h3>Papierkorb mit Widerrufen</h3><p>Hol Bilder gleich wieder zurück, die du in den Papierkorb gelegt hast, mit „Widerrufen“ oder ⌘Z.</p></div>
+        <div><h3>Alle vier Pfeiltasten</h3><p>Auch mit den Pfeilen nach oben und unten gehst du durch die Galerie, und das ausgewählte Bild ist immer ganz zu sehen.</p></div>
+        <div><h3>Filter entfernen</h3><p>Lässt ein Filter nichts mehr übrig, holt eine Taste deine Bilder zurück.</p></div>
+        <div><h3>Export mit allen Bearbeitungen <span class="tag">Pro</span></h3><p>Exportierte Kopien enthalten auch Bearbeitungen, die du noch nicht gesichert hast.</p></div>
+        <div><h3>Fragt, bevor ein Ordner geht</h3><p>Ein Ordner mit Bildern wird erst entfernt, wenn du es bestätigst.</p></div>
       </div>
-      <p class="note">Die Fotos in diesen Screenshots sind gemeinfrei oder CC0, von Wikimedia Commons, unter anderem von National Park Service, Grand Canyon Conservancy, Wilfredo Rodríguez und Jebulon.</p>
     </section>
     <section id="files" class="wrap rule">
       <h2>Deine Dateien bleiben deine</h2>
@@ -227,9 +238,13 @@
         <div><h3>Von überall hinzufügen</h3><p>Per Drag &amp; Drop, aus der Zwischenablage, aus Fotos, aus Dateien oder über das Dienste-Menü im Finder.</p></div>
         <div><h3>Kopieren oder liegen lassen</h3><p>Bilder werden in einen Mediathekordner deiner Wahl kopiert oder bleiben, wo sie sind, auch in iCloud Drive und anderen Cloud-Ordnern.</p></div>
         <div><h3>Ordner, die aktuell bleiben</h3><p>Ein hinzugefügter Ordner ist kostenlos, mit Pro sind es beliebig viele. Hinzugefügte Ordner behalten ihre Unterordner. Neue Dateien erscheinen von selbst, umbenannte behalten Titel und Tags.</p></div>
-        <div><h3>Export <span class="tag">Pro</span></h3><p>Sichere Kopien als JPEG, HEIC oder PNG in der passenden Größe, sortiert in Ordner nach Kategorie, Jahr, Monat oder Kamera. Originale ändern sich nicht.</p></div>
+        <div><h3>Export <span class="tag">Pro</span></h3><p>Sichere Kopien als JPEG, HEIC, PNG, TIFF oder AVIF in der passenden Größe, sortiert in Ordner nach Kategorie, Jahr, Monat oder Kamera. Originale ändern sich nicht.</p></div>
         <div><h3>iCloud-Synchronisierung <span class="tag">Pro</span></h3><p>Auf Wunsch bleiben Titel, Tags, Sammlungen und kopierte Bilder auf Mac, iPhone und iPad gleich, über deine private iCloud.</p></div>
         <div><h3>Kurzbefehle</h3><p>Aktionen fügen Bilder hinzu, analysieren sie oder schlagen einen Dateinamen vor. So passt Gallarium in deine eigenen Abläufe. Die letzten beiden brauchen Pro.</p></div>
+        <div><h3>Ordner ausblenden</h3><p>Halte einen Ordner aus „Alle Bilder“ heraus. Das gilt je Gerät.</p></div>
+        <div><h3>In keinem Ordner</h3><p>Sieh, welche Bilder in keinem deiner hinzugefügten Ordner liegen.</p></div>
+        <div><h3>Zeichen für Cloud und Server</h3><p>Eine blaue Wolke markiert Bilder, die in einem Cloud- oder Serverordner liegen.</p></div>
+        <div><h3>Flüssig mit entfernten Ordnern</h3><p>Beim Scrollen werden keine Originale geladen, sondern erst, wenn du ein Bild öffnest.</p></div>
       </div>
     </section>
     <section id="devices" class="wrap rule">
@@ -245,6 +260,15 @@
         <div><h3>Hilfe direkt in der App</h3><p>Eine Anleitung zu den wichtigsten Funktionen, auf dem Mac im Menü „Hilfe“, auf iPhone und iPad in den Einstellungen.</p></div>
         <div><h3>Alle Tastaturkurzbefehle</h3><p>Die Hilfe zeigt alle Kurzbefehle danach geordnet, wo sie gelten, von der Galerie bis zu „Retuschieren“ und „Fotos auswählen“.</p></div>
       </div>
+      <h3 class="group">Schneller auf dem iPhone</h3>
+      <figure class="wide phone-shot"><img src="../assets/iphone-folders-de.webp" width="800" height="1649" loading="lazy" decoding="async" alt="Die Ordnerleiste auf dem iPhone: Ordner mit Vorschauen ihrer Bilder über der Galerie."><figcaption><strong>Ordner mit einem Wisch</strong><span>Streiche vom linken Rand nach innen, und du siehst deine Ordner mit Vorschauen.</span></figcaption></figure>
+      <figure class="wide phone-shot flip"><img src="../assets/iphone-sheet-de.webp" width="800" height="1649" loading="lazy" decoding="async" alt="Ein großes Bild auf dem iPhone, darunter seine Infos und Bearbeitungen auf einer Glasfläche."><figcaption><strong>Details unter dem Bild</strong><span>Infos und Bearbeitungen kommen von unten, und du kannst das Bild darüber weiter vergrößern.</span></figcaption></figure>
+      <div class="features">
+        <div><h3>Infos und Bearbeitungen von rechts</h3><p>Streiche vom rechten Rand nach innen und geh mit den kleinen Vorschauen, den Pfeilen oder einem Wisch durch deine Bilder.</p></div>
+        <div><h3>Auch im Querformat</h3><p>Dreh das iPhone, und das Bild steht neben Infos und Bearbeitungen. Die Mediathek nutzt die ganze Breite.</p></div>
+        <div><h3>In den Details vergrößern</h3><p>Ziehe das Bild direkt unter „Info“ oder „Bearbeiten“ auf oder tippe doppelt, auf iPhone und iPad.</p></div>
+      </div>
+      <p class="note">Die Fotos in diesen Screenshots sind gemeinfrei oder CC0, von Wikimedia Commons, unter anderem von National Park Service, Grand Canyon Conservancy, Wilfredo Rodríguez und Jebulon.</p>
     </section>
     <section id="shortcuts" class="wrap rule">
       <h2>Die Hände bleiben auf der Tastatur</h2>
@@ -281,7 +305,7 @@
       <h2>Fragen und Antworten</h2>
       <details><summary>Ist Gallarium ein Abo?</summary><p>Nein. Gallarium Pro ist eine einmalige Zahlung von 9,99 € für Mac, iPhone und iPad und lässt sich mit der Familie teilen. Die kostenlose Version ist zeitlich unbegrenzt.</p></details>
       <details><summary>Verschiebt oder ändert Gallarium meine Dateien?</summary><p>Nur, wenn du es möchtest. Dateien in hinzugefügten Ordnern bleiben an ihrem Ort. Umbenennen, Tags schreiben und das Sichern einer Bearbeitung ändern die Datei. „Kopie sichern“ und der Export lassen das Original unverändert.</p></details>
-      <details><summary>Werden meine Bilder hochgeladen?</summary><p>Nicht für die Analyse. Wenn du die iCloud-Synchronisierung einschaltest, liegen kopierte Bilder in deiner privaten iCloud. Mehr dazu in der <a href="privacy.html">Datenschutzerklärung</a>.</p></details>
+      <details><summary>Werden meine Bilder hochgeladen?</summary><p>Nicht für die Analyse. Wenn du die iCloud-Synchronisierung einschaltest, liegen kopierte Bilder in deiner privaten iCloud. Ab Version 1.2 gilt das auch für kleine Vorschauen von Bildern in eigenen Ordnern; du kannst sie ausschalten. Mehr dazu in der <a href="privacy.html">Datenschutzerklärung</a>.</p></details>
       <details><summary>Brauche ich Apple Intelligence?</summary><p>Nicht für Galerie, Suche, Sammlungen oder Bearbeitung. Ausführliche Titel, Zusammenfassungen und Kategorien brauchen ein Gerät, das Apple Intelligence unterstützt und auf dem es eingeschaltet ist. Andere Geräte nutzen eine einfachere Bilderkennung auf dem Gerät.</p></details>
       <details><summary>Was, wenn ein Vorschlag falsch ist?</summary><p>Ändere ihn. Titel, Tags, Kategorien und den Bildtyp kannst du bearbeiten. Du kannst auch die Kategorien zurücksetzen und ein Bild erneut analysieren.</p></details>
       <details><summary>Welche Bildformate gehen?</summary><p>Die Formate, die dein System öffnen kann, etwa JPEG, HEIC, PNG, TIFF, GIF und WebP, sowie RAW-Dateien wie ARW, CR3, DNG, NEF, ORF und RAF. SVG-Dateien werden nicht unterstützt.</p></details>
