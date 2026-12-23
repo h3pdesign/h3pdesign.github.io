@@ -41,7 +41,7 @@
           <p class="kicker">Image library for Mac, iPhone and iPad</p>
           <h1>See your images, not their file names.</h1>
           <p class="lede">Gallarium fills the window with your photos, screenshots, illustrations and references, with only a hairline between them. Apple Intelligence can name and sort them, right on your device.</p>
-          <p class="note"><a href="#new"><strong>New in version 1.1: Pick Photos, twelve looks and better sharpening</strong></a></p>
+          <p class="note"><a href="#new"><strong>Coming in version 1.1.1: masks, free crop, Tilt-Shift and star ratings</strong></a></p>
           <!-- When the Mac version is in the App Store: remove the TestFlight button and the Mac sentence in the note below. -->
           <div class="actions"><a class="button primary" href="https://apps.apple.com/app/gallarium-image-masonry/id6849888587" target="_blank" rel="noopener noreferrer">Download on the App Store<span class="sr"> (opens in a new tab)</span></a><a class="button soon" href="https://testflight.apple.com/join/Hw9WbMkM" target="_blank" rel="noopener noreferrer">Mac beta on TestFlight<span class="sr"> (opens in a new tab)</span></a><a class="button coffee" href="https://buymeacoffee.com/h3pdesign" target="_blank" rel="noopener noreferrer" aria-label="Buy me a coffee (opens in a new tab)"><svg class="cup" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V9Zm12 1.5h1a2.3 2.3 0 0 1 0 4.6h-1.1M8.5 3v2.5M12 3v2.5"/></svg><span>Buy me a coffee</span></a></div>
           <p class="note">In the App Store for iPhone and iPad. The Mac version is still in Apple’s review, so for now it’s on TestFlight. For macOS 26, iOS 26 and iPadOS 26 or later. In English and German.</p>
@@ -81,11 +81,14 @@
       <figure class="wide phone-shot"><img src="assets/iphone-details.webp" width="800" height="1658" loading="lazy" decoding="async" alt="Details of a painting on iPhone: a summary from Apple Intelligence, categories, tags and colors."><figcaption><strong>Details at a glance</strong><span>The summary, categories, tags and colors sit together. Tap to change the title, the categories or the tags.</span></figcaption></figure>
       <div class="features">
         <div><h3>Title, summary and tags</h3><p>Each image gets a readable title, a sentence about what it shows, and tags you can search for.</p></div>
-        <div><h3>Up to three categories</h3><p>From Architecture and Food to Typography, UI Design and Archaeological Find. Edit the list to match your own collection.</p></div>
+        <div><h3>Up to three categories</h3><p>From Architecture and Food to Woman, Man, Typography, UI Design and Archaeological Find. Edit the list to match your own collection.</p></div>
         <div><h3>Suggests new categories</h3><p>When several images in Other share a place or subject, Gallarium offers it as a new category and moves them there.</p></div>
         <div><h3>Knows the type of image</h3><p>Photos, screenshots, illustrations, scans and AI-generated images are told apart, first from the file’s metadata.</p></div>
         <div><h3>Asks first</h3><p>New images are analyzed only when you say so, unless you turn on automatic analysis. An interrupted run continues at the next launch.</p></div>
         <div><h3>Tags in Finder and Spotlight</h3><p>On the Mac, tags and categories can be written to the files, so you find them outside Gallarium too.</p></div>
+        <div><h3>Pause and resume</h3><p>Pause the analysis when you need your device for something else. Images still waiting are kept, even after a restart.</p></div>
+        <div><h3>Titles come first</h3><p>Titles, tags and categories appear sooner. The ratings for Highlights follow in the background.</p></div>
+        <div><h3>Faces are your choice</h3><p>Turn face recognition on or off right below the analysis options in Settings. Turning it off also removes the faces and names it found.</p></div>
       </div>
     </section>
     <section id="rename" class="wrap rule">
@@ -143,11 +146,18 @@
         <div><h3>Presets and LUTs</h3><p>Start from twelve built-in presets or save your own. Import .cube LUTs, set their strength, and save your edit as a LUT for other apps.</p></div>
         <div><h3>Nothing lost by accident</h3><p>Unsaved edits are kept while you move between images. Save writes into the file; Save Copy leaves the original alone.</p></div>
       </div>
+      <h3 class="group">New looks and cleaner sharpening</h3>
+      <figure class="wide"><img src="assets/luts.webp" width="1600" height="1432" loading="lazy" decoding="async" alt="One photo of a bison herd in twelve looks, from Natural Contrast and Soft Film to Sepia and Noir."><figcaption><strong>Twelve looks, built in</strong><span>Each one is a LUT made for Gallarium. Pick a look, then set how strong it should be.</span></figcaption></figure>
+      <div class="features">
+        <div><h3>See a preset before you use it</h3><p>Every preset and LUT is a small preview of your own image, so you choose by eye and not by name.</p></div>
+        <div><h3>Sharpening without the grain</h3><p>Sharpening now works on edges and adds far less noise. Radius, Detail and Masking let you decide what gets sharper.</p></div>
+        <div><h3>Hold to compare</h3><p>Hold the button at the bottom left of the large image, or the O key, to see the original. Let go and your edit is back.</p></div>
+        <div><h3>Remove whole objects</h3><p>On macOS 27, iOS 27 and iPadOS 27, brush over about half of an object and Gallarium finds the rest. On version 26, it removes the area you brushed.</p></div>
+      </div>
+      <p class="note">The photo in this picture: Grand Canyon Conservancy, public domain.</p>
     </section>
-    <section id="new" class="wrap rule">
-      <h2>New in version 1.1</h2>
-      <p class="intro">Gallarium is moving quickly. Version 1.1 is waiting for Apple’s review and isn’t in the App Store yet. You can already <a class="textlink" href="https://testflight.apple.com/join/Hw9WbMkM">try it on TestFlight</a> on iPhone and iPad. The Mac follows.</p>
-      <h3 class="group">Pick Photos: choose your best RAW shots <span class="tag">Pro</span> <span class="tag soft">On TestFlight</span></h3>
+    <section id="pick" class="wrap rule">
+      <h2>Pick Photos: choose your best RAW shots <span class="tag">Pro</span></h2>
       <p class="intro">Come home from a game or a wedding, open the folder or memory card and start choosing right away, on Mac, iPad and iPhone. Nothing is imported, and your originals never change.</p>
       <figure class="wide"><img src="assets/pick-mac.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pick Photos on the Mac: a large photo of a bison, rated five stars and picked, with the other photos in a strip below."><figcaption><strong>One key per decision</strong><span>Pick, reject, stars and labels sit below the photo, with the rest of the shoot in a strip.</span></figcaption></figure>
       <figure class="wide tablet flip"><img src="assets/pick-grid.webp" width="1200" height="1567" loading="lazy" decoding="async" alt="Pick Photos on iPad: a grid of bison photos with bursts grouped, crowns on the sharpest frames, and picks, stars and color labels."><figcaption><strong>The whole shoot at a glance</strong><span>Bursts share a frame, a crown marks the sharpest photo, and rejected ones fade.</span></figcaption></figure>
@@ -172,30 +182,43 @@
         <div><dt><kbd>?</kbd></dt><dd>Show all shortcuts</dd></div>
       </dl>
       <p class="note">Photos in these screenshots: Grand Canyon Conservancy, public domain.</p>
-      <h3 class="group">Editing: new looks and cleaner sharpening <span class="tag">Pro</span> <span class="tag soft">On TestFlight</span></h3>
-      <figure class="wide"><img src="assets/luts.webp" width="1600" height="1432" loading="lazy" decoding="async" alt="One photo of a bison herd in twelve looks, from Natural Contrast and Soft Film to Sepia and Noir."><figcaption><strong>Twelve looks, built in</strong><span>Each one is a LUT made for Gallarium. Pick a look, then set how strong it should be.</span></figcaption></figure>
+    </section>
+    <section id="new" class="wrap rule">
+      <h2>Coming in version 1.1.1</h2>
+      <p class="intro">The next update makes editing more precise and the iPhone app quicker to use. It’s waiting for Apple’s review and isn’t in the App Store yet. You can already <a class="textlink" href="https://testflight.apple.com/join/Hw9WbMkM">try it on TestFlight</a> on iPhone and iPad. The Mac follows.</p>
+      <h3 class="group">Editing, down to a part of the image <span class="tag">Pro</span> <span class="tag soft">On TestFlight</span></h3>
+      <figure class="wide phone-shot flip"><img src="assets/iphone-crop.webp" width="800" height="1649" loading="lazy" decoding="async" alt="Free crop on iPhone: a frame over a photo with handles on its corners and sides."><figcaption><strong>Crop by hand</strong><span>Drag the corners, the sides or the whole frame until it fits.</span></figcaption></figure>
       <div class="features">
-        <div><h3>See a preset before you use it</h3><p>Every preset and LUT is a small preview of your own image, so you choose by eye and not by name.</p></div>
-        <div><h3>Sharpening without the grain</h3><p>Sharpening now works on edges and adds far less noise. Radius, Detail and Masking let you decide what gets sharper.</p></div>
-        <div><h3>Hold to compare</h3><p>Hold the button at the bottom left of the large image, or the O key, to see the original. Let go and your edit is back.</p></div>
-        <div><h3>Remove whole objects</h3><p>On macOS 27, iOS 27 and iPadOS 27, brush over about half of an object and Gallarium finds the rest. On version 26, it removes the area you brushed.</p></div>
+        <div><h3>Masks</h3><p>Limit any adjustment to a circle, one side of a line, the area you paint or the main subject.</p></div>
+        <div><h3>Free crop</h3><p>Choose any shape with the frame, then straighten, turn or flip beside it.</p></div>
+        <div><h3>Tilt-Shift</h3><p>Blur everything around a circle or a line at any angle. Set the blur, the sharp area and the transition.</p></div>
+        <div><h3>Undo and redo</h3><p>Step back and forward through your edits, also with ⌘Z and ⇧⌘Z.</p></div>
+        <div><h3>Everything in Zoom &amp; Retouch</h3><p>All sliders, presets and LUTs now sit beside the zoomed image, or below it on iPhone.</p></div>
+        <div><h3>Large objects, cleaner</h3><p>The healing brush fills large areas from beside them, so horizons and houses line up better.</p></div>
       </div>
-      <p class="note">The photo in this picture: Grand Canyon Conservancy, public domain.</p>
-      <h3 class="group">Better sorting <span class="tag">Pro</span> <span class="tag soft">On TestFlight</span></h3>
+      <h3 class="group">Many images at once <span class="tag">Pro</span> <span class="tag soft">On TestFlight</span></h3>
       <div class="features">
-        <div><h3>Pause and resume</h3><p>Pause the analysis when you need your device for something else. Images still waiting are kept, even after a restart.</p></div>
-        <div><h3>Titles come first</h3><p>Titles, tags and categories appear sooner. The ratings for Highlights follow in the background.</p></div>
-        <div><h3>Faces are your choice</h3><p>Turn face recognition on or off right below the analysis options in Settings. Turning it off also removes the faces and names it found.</p></div>
-        <div><h3>More categories for people</h3><p>Woman and Man join the standard categories, and adult images get a category of their own. Remove any you don’t need.</p></div>
-        <div><h3>No repeated questions</h3><p>Images that Apple Intelligence declines to describe are no longer offered for analysis again and again.</p></div>
-        <div><h3>Picks up where it stopped</h3><p>If you leave the app during an analysis, the images that were cut short are analyzed again.</p></div>
+        <div><h3>Presets, LUTs and Auto Adjust</h3><p>Select several images and give them the same look, or let each one be measured and adjusted.</p></div>
+        <div><h3>Copy and paste edits</h3><p>Take the edits of one image and put them on one or many others. Crop and retouching stay with the original.</p></div>
+        <div><h3>TIFF and AVIF</h3><p>Export adds two formats to JPEG, HEIC and PNG.</p></div>
       </div>
-      <h3 class="group">Easier to get started <span class="tag soft">On TestFlight</span></h3>
+      <h3 class="group">Stars, filter and folders <span class="tag soft">On TestFlight</span></h3>
       <div class="features">
-        <div><h3>A short introduction</h3><p>The first start shows what Gallarium can do in six short pages. Skip it if you like, and open it again from Help.</p></div>
-        <div><h3>Help inside the app</h3><p>A guide to the main features, in the Help menu on the Mac and under Settings on iPhone and iPad.</p></div>
-        <div><h3>Every keyboard shortcut</h3><p>Help lists all shortcuts by where they work, from the gallery to Retouch and Pick Photos.</p></div>
+        <div><h3>Star ratings</h3><p>Give an image one to five stars, on the keyboard with 1 to 5. Smart collections can use the rating, too.</p></div>
+        <div><h3>Hide a folder</h3><p>Keep a folder out of All Images. Each device has its own choice.</p></div>
+        <div><h3>Not in a Folder</h3><p>See which images aren’t in any of your added folders.</p></div>
+        <div><h3>Cloud and server badges</h3><p>A blue cloud marks images that are in a cloud or server folder.</p></div>
+        <div><h3>Stays quick with remote folders</h3><p>Scrolling no longer downloads the originals. Only opening an image does.</p></div>
       </div>
+      <h3 class="group">A quicker iPhone app <span class="tag soft">On TestFlight</span></h3>
+      <figure class="wide phone-shot"><img src="assets/iphone-folders.webp" width="800" height="1649" loading="lazy" decoding="async" alt="The folders sidebar on iPhone: folders with previews of their images over the gallery."><figcaption><strong>Folders, one swipe away</strong><span>Swipe in from the left border for your folders, with previews of what’s inside.</span></figcaption></figure>
+      <figure class="wide phone-shot flip"><img src="assets/iphone-sheet.webp" width="800" height="1649" loading="lazy" decoding="async" alt="A large image on iPhone with its details and edits in a glass sheet below it."><figcaption><strong>Details below the image</strong><span>Info and edits come up from the bottom, and you can keep zooming the image above.</span></figcaption></figure>
+      <div class="features">
+        <div><h3>Info and edits from the right</h3><p>Swipe in from the right border, then go through your images with the small previews, the arrows or a swipe.</p></div>
+        <div><h3>Works sideways</h3><p>Turn the iPhone and the image sits beside its info and edits, while the library uses the full width.</p></div>
+        <div><h3>Zoom in the details</h3><p>Pinch or double-tap the image right in Info or Edit, on iPhone and iPad.</p></div>
+      </div>
+      <p class="note">The photos in these screenshots are public domain or CC0, from Wikimedia Commons, by the National Park Service, Grand Canyon Conservancy, Wilfredo Rodríguez, Jebulon and others.</p>
     </section>
     <section id="files" class="wrap rule">
       <h2>Your files stay yours</h2>
@@ -218,6 +241,9 @@
         <div><h3>Mac</h3><p>Menus, keyboard shortcuts, drag and drop, Finder tags and a borderless viewer.</p></div>
         <div><h3>iPhone and iPad</h3><p>Pinch to change the columns, swipe between images, select several at once and share them.</p></div>
         <div><h3>Variations</h3><p>On devices with Image Playground, create new variations of an image and keep them in your library.</p></div>
+        <div><h3>A short introduction</h3><p>The first start shows what Gallarium can do in six short pages. Skip it if you like, and open it again from Help.</p></div>
+        <div><h3>Help inside the app</h3><p>A guide to the main features, in the Help menu on the Mac and under Settings on iPhone and iPad.</p></div>
+        <div><h3>Every keyboard shortcut</h3><p>Help lists all shortcuts by where they work, from the gallery to Retouch and Pick Photos.</p></div>
       </div>
     </section>
     <section id="shortcuts" class="wrap rule">
@@ -247,7 +273,7 @@
       <p class="intro">One payment covers Mac, iPhone and iPad. There is no subscription.</p>
       <div class="plans">
         <div class="plan"><h3>Gallarium</h3><p class="cost">Free</p><ul><li>All four gallery layouts and the viewer</li><li>The built-in library and one added folder</li><li>Search by text, color and type</li><li>Collections and smart collections</li><li>Dates, Trips &amp; Events and photo information</li><li>Duplicates and renaming by pattern</li><li>Variations with Image Playground</li></ul></div>
-        <div class="plan best"><h3>Gallarium Pro</h3><p class="cost">€9.99, one payment</p><ul><li>Titles, tags and categories from Apple Intelligence</li><li>Smart Rename</li><li>Highlights and wallpapers</li><li>People</li><li>All editing tools, presets, LUTs and RAW</li><li>Pick Photos for RAW shoots (new in 1.1)</li><li>Export with formats, sizes and folders</li><li>iCloud sync</li><li>Any number of folders</li><li>Family Sharing</li></ul></div>
+        <div class="plan best"><h3>Gallarium Pro</h3><p class="cost">€9.99, one payment</p><ul><li>Titles, tags and categories from Apple Intelligence</li><li>Smart Rename</li><li>Highlights and wallpapers</li><li>People</li><li>All editing tools, presets, LUTs and RAW</li><li>Pick Photos for RAW shoots</li><li>Export with formats, sizes and folders</li><li>iCloud sync</li><li>Any number of folders</li><li>Family Sharing</li></ul></div>
       </div>
       <p class="note">The price is for Germany and can differ in other countries. Try everything in Pro free for 7 days. The trial ends by itself and costs nothing. Your images, folders and saved edits stay if Pro or the trial ends.</p>
     </section>
