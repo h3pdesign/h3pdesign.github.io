@@ -20,7 +20,7 @@ h1{font:700 42px/1.2 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-seri
 h2{font:700 26px/1.3 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;margin:56px 0 8px}
 h2.subtitle{font-weight:400;font-size:22px;color:#6b6b6b;margin:0 0 32px}
 figure{margin:36px 0;text-align:center} img{max-width:100%;height:auto}
-figure img[src*="iphone"],figure img[src*="watch"]{max-height:640px;width:auto}
+figure img[src*="iphone"],figure img[src*="crop"],figure img[src*="watch"]{max-height:640px;width:auto}
 figure img[src*="ipad"]{max-height:760px;width:auto}
 figcaption{font:15px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:#6b6b6b;margin-top:10px}
 a{color:inherit} ul{padding-left:24px} li{margin:6px 0}
@@ -42,7 +42,7 @@ html{scroll-behavior:smooth}
 <p>You decide how dense it looks: the tile size, the spacing, the corner radius, and a light or dark background. On the Mac, Space opens the selected image in a borderless window that floats over your work, like Quick Look. You can also choose Gallarium to open an image from Finder and page through its folder without adding anything to your library.</p>
 
 <h2>Sorted by Apple Intelligence, on your device</h2>
-<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/iphone-details.png" alt="Details of a painting on iPhone: a summary from Apple Intelligence, categories, tags and colors"><figcaption>Summary, categories, tags and colors in one place.</figcaption></figure>
+<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/iphone-details.png?v=2" alt="Details of a castle photo on iPhone: its stars, a summary from Apple Intelligence and its categories"><figcaption>Rating, summary and categories in one place.</figcaption></figure>
 <p>Gallarium looks at what an image shows and writes down what you would have typed yourself: a readable title, a sentence about what it shows, tags you can search for, and up to three categories. It tells photos, screenshots, illustrations, scans and AI-generated images apart, first from the file's own metadata.</p>
 <p>It asks before it analyzes. Nothing is uploaded for it, and you can change every suggestion. On the Mac, tags and categories can also be written to the files, so Finder and Spotlight find them too.</p>
 <p><strong>Smart Rename</strong> then turns IMG_4021.jpg into something like <em>2026-08-03 Harbor At Sunset Copenhagen.jpg</em>, in a pattern and writing style you choose. Gallarium remembers the original name and can restore it.</p>
@@ -51,10 +51,10 @@ html{scroll-behavior:smooth}
 <figure><img src="https://h3pdesign.github.io/articles/gallarium/images/mac-highlights.png" alt="Highlights on the Mac: top picks, each with a title, a score and a sentence that says why"><figcaption>Each pick comes with its score and the reason it stands out.</figcaption></figure>
 <p>Every image gets a score. About two thirds of it is measured: aesthetics, sharpness, exposure, composition, color and resolution. One third is emotional impact, rated by Apple Intelligence. The best rise to the top with a sentence that says why.</p>
 <p>Highlights also finds wallpapers. It picks images with the right shape and size for your desktop or iPhone, with calm areas where the menu bar, icons or clock will sit. You always have the last word: add an image or take one out, whatever the score.</p>
-<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/iphone-highlights.png" alt="Highlights on iPhone in dark mode, showing iPhone wallpapers"><figcaption>iPhone Wallpapers shows only images that suit the screen.</figcaption></figure>
+<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/ipad-highlights.png" alt="Highlights on iPad in dark mode: six top picks, each with a score and a reason"><figcaption>Top picks on iPad. The buttons above lead to edited images and wallpapers.</figcaption></figure>
 
 <h2>A full set of editing tools</h2>
-<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/ipad-editing.png" alt="Editing on iPad: the gallery on the upper half, the photo with its histogram and tools below"><figcaption>The gallery stays in view on the upper half while you edit below.</figcaption></figure>
+<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/ipad-editing.png?v=2" alt="Editing on iPad: the gallery on the upper half, a castle photo with its histogram and tools below"><figcaption>The gallery stays in view on the upper half while you edit below, here in version 1.2.</figcaption></figure>
 <p>Editing happens next to the gallery, with a live histogram and controls photographers will recognize: white balance, exposure, contrast, highlights and shadows, a tone curve, a color mixer for eight colors and color grading for shadows, midtones and highlights. Texture, clarity, dehaze, sharpening, noise reduction, vignette and grain are there too, along with crop, straighten and a retouch brush.</p>
 <p>Auto Adjust measures the image and sets light and color in one tap. RAW files are developed from the sensor data. You can start from twelve built-in presets, import .cube LUTs and set their strength, or save your own edit as a preset or a LUT for other apps. Save writes into the file, and Save Copy leaves the original alone.</p>
 
@@ -78,27 +78,32 @@ html{scroll-behavior:smooth}
 
 <h2>Edit just a part of the image</h2>
 <p>Masks limit any adjustment to a part of the image: a circle, one side of a line, the area you paint, or the main subject, which Gallarium finds on your device. Brighten the animal and leave the meadow alone, or darken only the sky.</p>
+<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/ipad-masks.png" alt="Masks on iPad: a circle around a lighthouse, with its own sliders beside it"><figcaption>A circle around the lighthouse, with its own sliders for light and color.</figcaption></figure>
 <figure><img src="https://h3pdesign.github.io/articles/gallarium/images/crop.png" alt="Free crop on iPhone with a frame over the photo"><figcaption>Drag the corners, the sides or the whole frame.</figcaption></figure>
 <p>Crop has a frame you can drag to any shape, with straighten, turn and flip beside it. Undo and redo step through all your edits.</p>
+<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/ipad-tilt.png" alt="Tilt-Shift on iPad: a train station from above, sharp along a tilted line and blurred around it"><figcaption>A real train station that looks like a model.</figcaption></figure>
 <p>Tilt-Shift makes a real scene look like a miniature. It blurs everything around a circle or a line at any angle, and you drag on the image to move the sharp area. All sliders, presets and LUTs are there while you are zoomed in, so you don't have to leave the zoomed image to change the light.</p>
 <p>Like all editing tools, these are part of Gallarium Pro.</p>
 
 <h2>One look for the whole set</h2>
+<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/ipad-batch.png" alt="Editing nine images together on iPad, with a preview, presets and profiles"><figcaption>Nine images, one look, previewed on the first one.</figcaption></figure>
 <p>With Pro, you can select several images and give them the same preset or LUT, or let Auto Adjust measure each one. You can also copy the edits of one image and paste them onto others.</p>
 <p>Star ratings are free for everyone. Give an image one to five stars, then let the Filter show only what you need, by file type, rating, shape or size in pixels.</p>
+<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/iphone-filter.png" alt="The Filter on iPhone, set to at least four stars, with nine matching images"><figcaption>The Filter, set to four stars or more.</figcaption></figure>
 
 <h2>A quicker iPhone app</h2>
 <figure><img src="https://h3pdesign.github.io/articles/gallarium/images/iphone-folders.png" alt="The folders sidebar on iPhone with previews of the images inside"><figcaption>Your folders are one swipe away.</figcaption></figure>
 <p>On iPhone, swipe in from the left border for your folders, with previews of what is inside, and from the right border for the info and edits of an image. Held sideways, the iPhone shows the image beside its details.</p>
-<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/iphone-sheet.png" alt="A large image on iPhone with its details in a glass sheet below"><figcaption>The image stays in view and can still be zoomed.</figcaption></figure>
+<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/iphone-sheet.png?v=2" alt="A large image on iPhone with its details in a glass sheet below"><figcaption>The image stays in view and can still be zoomed.</figcaption></figure>
 <p>In the large view, info and edits come up from the bottom while the image above stays in view, ready to zoom. Scrolling through folders in the cloud or on a server doesn't download the originals. Only opening an image does.</p>
-<p><em>Photos in the crop and iPhone folder screenshots: public domain or CC0, from Wikimedia Commons, by the National Park Service, Grand Canyon Conservancy, Wilfredo Rodríguez, Jebulon and others.</em></p>
+<p><em>Photos in the iPhone and iPad screenshots: public domain or CC0, from Wikimedia Commons, by the National Park Service, Grand Canyon Conservancy, Wilfredo Rodríguez, Jebulon, Norfolks disused railways and others.</em></p>
 
 <h2>Coming next: version 1.2</h2>
 <p>Version 1.2 isn't in the App Store yet. It comes to <a href="https://testflight.apple.com/join/Hw9WbMkM">TestFlight</a> first, as soon as Apple has approved the test build.</p>
 <p><strong>More room to edit.</strong> I rearranged the Edit panel on Mac, iPhone and iPad. The tools share one row under the histogram, and the tone sliders are longer and start higher up, so there is less to scroll. On iPad, the edits open beside the large image, and with the iPad held sideways the sliders stand in two columns.</p>
 <figure><img src="https://h3pdesign.github.io/articles/gallarium/images/ipad-edit.png" alt="The new Edit panel on iPad: a large photo of Neuschwanstein Castle with the histogram, tools, presets and tone sliders beside it"><figcaption>The new Edit panel in version 1.2. Photo: Wilfredo Rodríguez, CC0.</figcaption></figure>
 <p><strong>Stars that travel.</strong> Gallarium can save your star ratings as XMP files beside the photos, the format Lightroom and Capture One read. Pick Photos does the same with picks, stars and color labels, and leaves everything Lightroom already wrote there alone. Exported copies can carry the stars inside. Your originals don't change.</p>
+<figure><img src="https://h3pdesign.github.io/articles/gallarium/images/ipad-export.png" alt="Export on iPad for twelve images, with the option to include stars for Lightroom and Capture One"><figcaption>One switch in Export, and the copies carry their stars.</figcaption></figure>
 <p><strong>The whole library on every device.</strong> Images in a folder on your Mac stay on your Mac. With iCloud sync, your iPhone and iPad now show them as small previews. They go to your private iCloud, a thousand of them take about 30 MB, and you can switch them off.</p>
 <p>There are smaller things too: undo for the Trash, arrow keys that move up and down, exports that include edits you haven't saved yet, and German titles when the app runs in German.</p>
 
